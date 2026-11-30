@@ -1,15 +1,16 @@
 /**
- * Refresh src/data/weather.json and src/data/tides.json from the
- * upstream APIs.
+ * Refresh src/data/weather.json, tides.json and water-quality.json
+ * from the upstream APIs.
  *
- * Run with `npm run refresh:conditions`. Safe to run repeatedly: a
- * source whose snapshot is younger than REFRESH_AFTER_MS is skipped,
- * so the scheduled workflow can tick every 30 minutes (cheap no-ops)
- * while data is actually fetched, committed, and deployed on a ~3h
- * cadence. Set FORCE_REFRESH=1 to bypass the freshness check.
+ * Run with `npm run refresh:conditions`. Safe to run repeatedly: each
+ * source refreshes once per slot (see REFRESH_SLOT_MS) and is skipped
+ * while its snapshot is from the current one, so the scheduled
+ * workflow can tick every 30 minutes (cheap no-ops) while data is
+ * actually fetched, committed, and deployed once every 3 hours. Set
+ * FORCE_REFRESH=1 to bypass the check.
  *
  * This is the build-time equivalent of the WP `vt_sidebar_*_cache`
- * options. Outputs are tiny (<2KB) and meant to be committed so the
+ * options. Outputs are small (a few KB) and meant to be committed so the
  * deploy carries a known-good snapshot if the next refresh fails.
  *
  * Sources:
@@ -30,9 +31,10 @@
  *     morning of exactly that on 2026-06-11).
  *   - We never overwrite an existing JSON with garbage. If an API
  *     still fails after the retries, or returns a shape we don't
- *     recognise, we keep the old snapshot in place. The other source
- *     is refreshed and committed independently, and the next 30-min
- *     tick retries the failed one because its snapshot stayed old.
+ *     recognise, we keep the old snapshot in place. The other sources
+ *     are refreshed and committed independently, and the next 30-min
+ *     tick retries the failed one because its snapshot is still from
+ *     an earlier slot.
  *   - The process exits non-zero only when a failing weather or tides
  *     snapshot has outlived its serving TTL (SITE.conditions, the
  *     same thresholds the widgets use for the "last good reading"
@@ -63,11 +65,22 @@ const TZ = 'Europe/London';
 const FETCH_TIMEOUT_MS = 20_000;
 // Pauses between fetch attempts; total attempts = length + 1.
 const RETRY_DELAYS_MS = [5_000, 15_000];
-// Skip a source whose snapshot is younger than this. With the
-// workflow ticking every 30 minutes this gives an effective ~3h
-// refresh cadence, and a ~30-minute retry loop while a source fails.
-const REFRESH_AFTER_MS = 165 * 60 * 1000; // 2h45m
-const WATER_REFRESH_AFTER_MS = 20 * 60 * 60 * 1000; // ~daily
+// Each source refreshes once per slot: a snapshot fetched before the
+// current slot opened is due, and the first run after that refreshes
+// it. While a source keeps failing its snapshot stays in the old slot,
+// so every 30-minute tick retries it. Slots open on fixed UTC
+// boundaries, every 3 hours from midnight, rather than a fixed time
+// after each source's own last fetch: weather and tides then fall due
+// in the same run and, unless a fetch fails, ship in one commit, so
+// one Pages build.
+// Per-source ages (refresh once ~2h45m old) let them settle 30 minutes
+// apart, which doubled the builds to 16-17 a day once the workflow's
+// 30-minute tick reliably landed.
+const REFRESH_SLOT_MS = 3 * 60 * 60 * 1000;
+// Water refreshes once per UTC day. Midnight is also a 3-hour
+// boundary, so that refresh normally lands in the same commit as
+// weather and tides instead of costing a build of its own.
+const WATER_REFRESH_SLOT_MS = 24 * 60 * 60 * 1000;
 const FORCE_REFRESH = process.env.FORCE_REFRESH === '1';
 const TIME_FMT = new Intl.DateTimeFormat('en-GB', {
 	hour: 'numeric',
@@ -337,17 +350,34 @@ function sleep(ms: number): Promise<void> {
 	return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-// Age of the snapshot already on disk, from its `fetchedAt`. Missing,
-// unreadable, or unparseable snapshots count as infinitely old, so they
-// are always refreshed and always alarm while the refresh keeps failing.
-function snapshotAgeMs(file: string): number {
+// When the snapshot already on disk was fetched, from its `fetchedAt`.
+// Missing, unreadable, or unparseable snapshots count as fetched
+// infinitely long ago, so they are always refreshed, and a weather or
+// tides one alarms while its refresh keeps failing (water never fails
+// the run). A `fetchedAt` in the future counts as unreadable too: it
+// can only come from a hand edit or a bad clock, and taken at face
+// value it would freeze the source until that time. The 10 minutes of
+// slack absorbs ordinary clock skew between runners.
+function snapshotFetchedAtMs(file: string): number {
 	try {
 		const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as { fetchedAt?: unknown };
 		const ts = typeof raw.fetchedAt === 'string' ? Date.parse(raw.fetchedAt) : NaN;
-		return Number.isFinite(ts) ? Date.now() - ts : Infinity;
+		if (!Number.isFinite(ts)) return -Infinity;
+		if (ts > Date.now() + 10 * 60_000) {
+			console.error(
+				`  ${path.basename(file)}: fetchedAt ${new Date(ts).toISOString()} is in the ` +
+					"future by this runner's clock; treating the snapshot as unreadable",
+			);
+			return -Infinity;
+		}
+		return ts;
 	} catch {
-		return Infinity;
+		return -Infinity;
 	}
+}
+
+function snapshotAgeMs(file: string): number {
+	return Date.now() - snapshotFetchedAtMs(file);
 }
 
 function formatAge(ms: number): string {
@@ -682,15 +712,23 @@ async function refreshTides(): Promise<boolean> {
 
 type SourceStatus = 'refreshed' | 'fresh' | 'failed';
 
+// Unix time counts from midnight UTC and both slot lengths divide a
+// day, so slots open on the hour: every 3 hours, or at midnight, UTC.
 async function runSource(
 	name: string,
 	file: string,
 	refresh: () => Promise<boolean>,
-	refreshAfterMs: number = REFRESH_AFTER_MS,
+	slotMs: number,
+	now: number,
 ): Promise<SourceStatus> {
-	const age = snapshotAgeMs(file);
-	if (!FORCE_REFRESH && age < refreshAfterMs) {
-		console.log(`  ${name}: snapshot is ${formatAge(age)} old, still fresh; skipping`);
+	const slotStart = Math.floor(now / slotMs) * slotMs;
+	const fetchedAt = snapshotFetchedAtMs(file);
+	if (!FORCE_REFRESH && fetchedAt >= slotStart) {
+		const opened = new Date(slotStart).toISOString().slice(11, 16);
+		console.log(
+			`  ${name}: snapshot is ${formatAge(now - fetchedAt)} old, already from the slot ` +
+				`that opened at ${opened} UTC; skipping`,
+		);
 		return 'fresh';
 	}
 	return (await refresh()) ? 'refreshed' : 'failed';
@@ -717,10 +755,12 @@ function failureIsAlarming(name: string, file: string, ttlMs: number): boolean {
 }
 
 console.log('Refreshing sidebar conditions...');
+// One instant for every source, so they all agree on the current slot.
+const now = Date.now();
 const [weatherStatus, tidesStatus, waterStatus] = await Promise.all([
-	runSource('weather', WEATHER_OUT, refreshWeather),
-	runSource('tides', TIDES_OUT, refreshTides),
-	runSource('water', WATER_OUT, refreshWaterQuality, WATER_REFRESH_AFTER_MS),
+	runSource('weather', WEATHER_OUT, refreshWeather, REFRESH_SLOT_MS, now),
+	runSource('tides', TIDES_OUT, refreshTides, REFRESH_SLOT_MS, now),
+	runSource('water', WATER_OUT, refreshWaterQuality, WATER_REFRESH_SLOT_MS, now),
 ]);
 
 let alarm = false;

@@ -1,29 +1,40 @@
 name: Refresh weather + tides snapshots
 
-# Refreshes src/data/{weather,tides}.json from Open-Meteo and Admiralty
-# EasyTide, then commits whatever changed so the next deploy carries the
-# updated snapshot. The static site is rebuilt by whatever pipeline
-# watches this repo (Cloudflare Pages, Netlify, etc.): pushing the
-# commit is what triggers the rebuild.
+# Refreshes src/data/{weather,tides,water-quality}.json from Open-Meteo,
+# Admiralty EasyTide and Natural Resources Wales (through
+# workers/water-proxy), then commits whatever changed so the next
+# deploy carries the updated snapshot. The static site is rebuilt by
+# whatever pipeline watches this repo (Cloudflare Pages, Netlify,
+# etc.): pushing the commit is what triggers the rebuild.
 #
-# Cadence: the cron ticks every 30 minutes, but the script skips any
-# source whose snapshot is younger than ~2h45m, so data is actually
-# fetched (and a rebuild triggered) roughly every 3 hours. Same
-# effective refresh cadence and build spend as the old 3-hourly cron;
-# the frequent tick exists to retry a failed fetch sooner than the
-# next 3-hour slot.
+# Cadence: the cron ticks every 30 minutes, but the script refreshes
+# each source only once per slot: every 3 hours from midnight UTC for
+# weather and tides, once a UTC day for water. Slots share their
+# boundaries, so every due source refreshes in the first run after a
+# slot opens and ships in one commit and one Pages build: 8 a day when
+# nothing fails, the same build spend as the old 3-hourly cron. The
+# frequent tick exists to retry a failed fetch sooner than the next
+# slot. Refreshing each source once its own snapshot was ~2h45m old
+# let weather and tides settle 30 minutes apart, which doubled the
+# builds to 16-17 a day once ticks reliably landed, close to the 500 a
+# month the Pages Free plan allows. One build per slot has a cost: a
+# failed Pages build now stands until the next slot's commit, up to 3
+# hours later, where the other source's commit often replaced it
+# sooner (30 minutes after a failed weather build, 2h30m after tides).
 #
-# Do not count on that retry being prompt. Tick minutes are 7,37
-# rather than 0,30 because the top of the hour is GitHub's most
+# GitHub's own schedule does not land every tick. Tick minutes are
+# 7,37 rather than 0,30 because the top of the hour is GitHub's most
 # congested slot, but congestion is only part of it: measured over the
 # 18 days to 2026-09-16, just 199 of ~878 scheduled ticks ran. The
 # median gap between delivered ticks was 2h01m rather than 30 minutes,
 # and the worst was 8h05m, which outlives the 6h weather TTL on its
-# own. The tick is a best-effort retry for fetches; anything that must
-# not be lost retries inside the job instead (see the push step).
+# own. The Cloudflare Worker in workers/refresh-trigger therefore also
+# dispatches this workflow, with force off, at 7,37 past each hour.
+# Still, the tick is a best-effort retry for fetches; anything that
+# must not be lost retries inside the job instead (see the push step).
 #
 # Failure semantics: a failed fetch keeps the previous snapshot, and
-# the other source still refreshes and commits independently. The job
+# the other sources still refresh and commit independently. The job
 # only goes red once a failing source's snapshot outlives its serving
 # TTL (6h weather / 12h tides, shared via SITE.conditions in
 # src/lib/site.ts). Red means visitors are seeing data we consider too
@@ -65,17 +76,18 @@ jobs:
 
       - run: npm run refresh:conditions
         env:
-          # Manual runs always refetch, skipping the freshness check.
+          # Manual runs refetch every source by default, skipping the
+          # slot check. The Worker's dispatches pass force=false.
           FORCE_REFRESH: ${{ inputs.force && '1' || '' }}
 
       # `!cancelled()` so this still runs when the refresh step exits
-      # non-zero (snapshot past its TTL): the other source may have
-      # refreshed fine and its data should still ship.
+      # non-zero (snapshot past its TTL): the other sources may have
+      # refreshed fine and their data should still ship.
       - name: Commit + push if data changed
         if: ${{ !cancelled() }}
         run: |
           if git diff --quiet src/data/weather.json src/data/tides.json src/data/water-quality.json; then
-            echo "No changes - upstream APIs returned identical data."
+            echo "No changes - every source was already refreshed this slot or failed to refresh (see the refresh step)."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
