@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-11-30T00:08:00.547Z",
+  "fetchedAt": "2026-12-01T00:08:01.800Z",
   "site": "Tywyn",
   "classification": "Excellent",
-  "classificationYear": 2025,
+  "classificationYear": 2026,
   "rainImpacted": true,
   "sample": {
     "takenIso": "2026-09-08T13:23:00.000Z",
-    "eColi": 18,
+    "eColi": null,
     "eColiQualifier": "=",
-    "enterococci": 10,
-    "enterococciQualifier": "<"
+    "enterococci": null,
+    "enterococciQualifier": "="
   }
 }
