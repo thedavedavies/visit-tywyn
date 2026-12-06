@@ -352,6 +352,28 @@
 			"tags": ["christmas"]
 		},
 		{
+			"title": "Tywyn Rotary Santa Sleigh",
+			"summary": "Tywyn Rotary Club's sleigh brings Santa to streets across Tywyn, Aberdyfi and the nearby villages on 11 days in December, ending at the Spar in Tywyn on Christmas Eve.",
+			"start_date": "2026-12-02",
+			"end_date": "2026-12-24",
+			"dates": [
+				"2026-12-02",
+				"2026-12-04",
+				"2026-12-07",
+				"2026-12-09",
+				"2026-12-11",
+				"2026-12-12",
+				"2026-12-14",
+				"2026-12-16",
+				"2026-12-18",
+				"2026-12-19",
+				"2026-12-24"
+			],
+			"location": "Tywyn, Aberdyfi and nearby villages",
+			"internal_url": "/events/tywyn-rotary-santa-sleigh/",
+			"tags": ["christmas"]
+		},
+		{
 			"title": "Winter Willow Wreath Workshop",
 			"summary": "Weave a willow wreath and dress it with festive foliage in the reserve's tractor shed, with all materials, a hot drink and a mince pie included.",
 			"start_date": "2026-12-05",
