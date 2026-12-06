@@ -109,6 +109,11 @@ const MONTH_FORMATTER = new Intl.DateTimeFormat('en-GB', {
 	timeZone: 'Europe/London',
 });
 
+const YEAR_FORMATTER = new Intl.DateTimeFormat('en-GB', {
+	year: 'numeric',
+	timeZone: 'Europe/London',
+});
+
 /**
  * Treat hand-edited `YYYY-MM-DD` + `HH:MM` as Europe/London local
  * time. Build servers run UTC; a bare `2026-07-18T11:00:00` string
@@ -271,15 +276,19 @@ export function upcomingEvents(limit?: number, now: Date = new Date()): Normalis
 export interface EventMonthGroup {
 	/** `YYYY-MM` sort key. */
 	key: string;
-	/** Display heading, e.g. "January". */
+	/** Display heading, e.g. "January", or "August 2027" outside the current year. */
 	label: string;
 	events: NormalisedEvent[];
 }
 
-function monthLabel(key: string): string {
+function monthLabel(key: string, currentYear: string): string {
 	const parts = key.split('-').map((n) => Number.parseInt(n, 10));
 	// UTC noon dodges any DST / midnight rollover when formatting.
-	return MONTH_FORMATTER.format(new Date(Date.UTC(parts[0]!, parts[1]! - 1, 1, 12)));
+	const month = MONTH_FORMATTER.format(new Date(Date.UTC(parts[0]!, parts[1]! - 1, 1, 12)));
+	// The calendar reads as the current year, so only a month from another
+	// year names it (an event already confirmed for next summer, say) -
+	// otherwise it sits after December as a second, unexplained "August".
+	return key.slice(0, 4) === currentYear ? month : `${month} ${parts[0]}`;
 }
 
 /**
@@ -291,6 +300,7 @@ function monthLabel(key: string): string {
  * page reads as a full annual reference (the card dims them).
  */
 export function eventsByMonth(now: Date = new Date(), tag?: string): EventMonthGroup[] {
+	const currentYear = YEAR_FORMATTER.format(now);
 	const groups = new Map<string, NormalisedEvent[]>();
 	for (const ev of getEvents(now)) {
 		if (tag && (ev.isPast || !ev.tags.includes(tag))) continue;
@@ -303,7 +313,7 @@ export function eventsByMonth(now: Date = new Date(), tag?: string): EventMonthG
 		.sort(([a], [b]) => a.localeCompare(b))
 		.map(([key, events]) => ({
 			key,
-			label: monthLabel(key),
+			label: monthLabel(key, currentYear),
 			events: events.sort((a, b) => {
 				if (a.monthOnly !== b.monthOnly) return a.monthOnly ? 1 : -1;
 				return a.startIso.localeCompare(b.startIso);

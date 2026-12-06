@@ -153,9 +153,12 @@
 		{
 			"title": "Race the Train",
 			"summary": "Tywyn's famous challenge, where runners race a Talyllyn Railway steam train across country between Tywyn and Abergynolwyn.",
-			"start_date": "2026-08-15",
+			"start_date": "2027-08-21",
+			"start_time": "11:30",
 			"location": "Tywyn",
-			"locality": "Tywyn"
+			"locality": "Tywyn",
+			"external_url": "https://www.racethetraintywyn.co.uk/",
+			"external_label": "Race details and entries"
 		},
 		{
 			"title": "Aberdyfi Food Festival",
@@ -346,6 +349,28 @@
 			"location": "Tywyn High Street",
 			"locality": "Tywyn",
 			"internal_url": "/events/tywyn-late-night-christmas-shopping/",
+			"tags": ["christmas"]
+		},
+		{
+			"title": "Tywyn Rotary Santa Sleigh",
+			"summary": "Tywyn Rotary Club's sleigh brings Santa to streets across Tywyn, Aberdyfi and the nearby villages on 11 days in December, ending at the Spar in Tywyn on Christmas Eve.",
+			"start_date": "2026-12-02",
+			"end_date": "2026-12-24",
+			"dates": [
+				"2026-12-02",
+				"2026-12-04",
+				"2026-12-07",
+				"2026-12-09",
+				"2026-12-11",
+				"2026-12-12",
+				"2026-12-14",
+				"2026-12-16",
+				"2026-12-18",
+				"2026-12-19",
+				"2026-12-24"
+			],
+			"location": "Tywyn, Aberdyfi and nearby villages",
+			"internal_url": "/events/tywyn-rotary-santa-sleigh/",
 			"tags": ["christmas"]
 		},
 		{
