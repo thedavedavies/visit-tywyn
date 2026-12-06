@@ -153,9 +153,12 @@
 		{
 			"title": "Race the Train",
 			"summary": "Tywyn's famous challenge, where runners race a Talyllyn Railway steam train across country between Tywyn and Abergynolwyn.",
-			"start_date": "2026-08-15",
+			"start_date": "2027-08-21",
+			"start_time": "11:30",
 			"location": "Tywyn",
-			"locality": "Tywyn"
+			"locality": "Tywyn",
+			"external_url": "https://www.racethetraintywyn.co.uk/",
+			"external_label": "Race details and entries"
 		},
 		{
 			"title": "Aberdyfi Food Festival",
