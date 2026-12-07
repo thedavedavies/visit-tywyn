@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-07T12:08:18.379Z",
+  "fetchedAt": "2026-12-07T15:08:05.991Z",
   "location": "Tywyn beach",
   "summary": "Overcast",
   "code": 3,
   "isDay": true,
-  "tempC": 9.4,
-  "feelsLikeC": 6.9,
-  "windMph": 5.1,
-  "windDir": "S",
-  "gustsMph": 8.9,
-  "humidity": 72,
-  "pressureHpa": 1040,
+  "tempC": 8.5,
+  "feelsLikeC": 6.7,
+  "windMph": 3.1,
+  "windDir": "SSW",
+  "gustsMph": 5.4,
+  "humidity": 81,
+  "pressureHpa": 1039,
   "rainChance": 0,
-  "observedLabel": "12:00 pm",
+  "observedLabel": "3:00 pm",
   "pollen": {
     "label": "Low",
     "species": "grass",
     "grainsM3": 0
   },
   "aqi": {
-    "value": 37,
+    "value": 34,
     "label": "Fair"
   },
   "seaTempC": 9.4,
   "waves": {
     "heightM": 0.38,
-    "periodS": 6.4,
+    "periodS": 6.8,
     "week": [
       {
         "date": "2026-12-07",
@@ -59,35 +59,11 @@
   },
   "hourly": [
     {
-      "timeIso": "2026-12-07T12:00:00.000Z",
-      "label": "12pm",
-      "code": 3,
-      "isDay": true,
-      "tempC": 9.4,
-      "rainChance": 0
-    },
-    {
-      "timeIso": "2026-12-07T13:00:00.000Z",
-      "label": "1pm",
-      "code": 3,
-      "isDay": true,
-      "tempC": 9.2,
-      "rainChance": 0
-    },
-    {
-      "timeIso": "2026-12-07T14:00:00.000Z",
-      "label": "2pm",
-      "code": 3,
-      "isDay": true,
-      "tempC": 9.2,
-      "rainChance": 0
-    },
-    {
       "timeIso": "2026-12-07T15:00:00.000Z",
       "label": "3pm",
       "code": 3,
       "isDay": true,
-      "tempC": 8.6,
+      "tempC": 8.5,
       "rainChance": 0
     },
     {
@@ -95,7 +71,7 @@
       "label": "4pm",
       "code": 3,
       "isDay": true,
-      "tempC": 8,
+      "tempC": 7.7,
       "rainChance": 0
     },
     {
@@ -103,7 +79,7 @@
       "label": "5pm",
       "code": 3,
       "isDay": false,
-      "tempC": 8.1,
+      "tempC": 7.8,
       "rainChance": 0
     },
     {
@@ -111,7 +87,7 @@
       "label": "6pm",
       "code": 3,
       "isDay": false,
-      "tempC": 8.1,
+      "tempC": 7.9,
       "rainChance": 0
     },
     {
@@ -119,7 +95,31 @@
       "label": "7pm",
       "code": 3,
       "isDay": false,
-      "tempC": 7.9,
+      "tempC": 7.4,
+      "rainChance": 0
+    },
+    {
+      "timeIso": "2026-12-07T20:00:00.000Z",
+      "label": "8pm",
+      "code": 3,
+      "isDay": false,
+      "tempC": 6.7,
+      "rainChance": 0
+    },
+    {
+      "timeIso": "2026-12-07T21:00:00.000Z",
+      "label": "9pm",
+      "code": 3,
+      "isDay": false,
+      "tempC": 7,
+      "rainChance": 0
+    },
+    {
+      "timeIso": "2026-12-07T22:00:00.000Z",
+      "label": "10pm",
+      "code": 3,
+      "isDay": false,
+      "tempC": 6.7,
       "rainChance": 0
     }
   ],
@@ -130,7 +130,7 @@
       "code": 3,
       "summary": "Overcast",
       "tempMaxC": 10.2,
-      "tempMinC": 7.1,
+      "tempMinC": 6.7,
       "rainChance": 0,
       "windMph": 7.8,
       "windDir": "S",
@@ -142,32 +142,32 @@
     {
       "date": "2026-12-08",
       "label": "Tue 8",
-      "code": 51,
-      "summary": "Light drizzle",
-      "tempMaxC": 11.2,
-      "tempMinC": 6.9,
+      "code": 53,
+      "summary": "Drizzle",
+      "tempMaxC": 11.1,
+      "tempMinC": 6.5,
       "rainChance": 100,
-      "windMph": 13,
+      "windMph": 12.8,
       "windDir": "SSW",
       "sunriseIso": "2026-12-08T08:13:00.000Z",
       "sunsetIso": "2026-12-08T16:02:00.000Z",
-      "uvIndexMax": 0,
-      "precipHours": 3
+      "uvIndexMax": 0.15,
+      "precipHours": 6
     },
     {
       "date": "2026-12-09",
       "label": "Wed 9",
       "code": 53,
       "summary": "Drizzle",
-      "tempMaxC": 11.4,
-      "tempMinC": 10.5,
+      "tempMaxC": 11.2,
+      "tempMinC": 10.3,
       "rainChance": 100,
-      "windMph": 13.6,
+      "windMph": 12.8,
       "windDir": "W",
       "sunriseIso": "2026-12-09T08:15:00.000Z",
       "sunsetIso": "2026-12-09T16:02:00.000Z",
-      "uvIndexMax": 0.25,
-      "precipHours": 19
+      "uvIndexMax": 0,
+      "precipHours": 14
     },
     {
       "date": "2026-12-10",
