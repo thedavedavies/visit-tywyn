@@ -586,6 +586,17 @@
 			"tags": ["christmas"]
 		},
 		{
+			"title": "Santa's Postbox at Morawel",
+			"summary": "Santa brings his postbox to Morawel for the afternoon, so children can post their Christmas letters to him in person. Put a name and address on the letter and he will write back from the North Pole.",
+			"start_date": "2026-12-12",
+			"start_time": "14:00",
+			"end_time": "15:30",
+			"location": "Morawel LL36, Tywyn",
+			"locality": "Tywyn",
+			"internal_url": "/events/santas-postbox-at-morawel/",
+			"tags": ["christmas"]
+		},
+		{
 			"title": "Tractors with Lights Parade",
 			"summary": "A convoy of Christmas-lit tractors sets off from Dolgellau farmers' mart at 16:30 and rolls through Llanelltyd and Bontddu, pausing in Barmouth's Main Car Park before carrying on to Porthmadog. Watching is free (the £10 entry is per vehicle taking part), and the money raised goes to Wales Air Ambulance, Prostate Cancer Cymru and Breast Cancer Care at Ysbyty Gwynedd.",
 			"start_date": "2026-12-13",
