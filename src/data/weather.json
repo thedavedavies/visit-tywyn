@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-09T06:08:03.971Z",
+  "fetchedAt": "2026-12-09T09:08:13.493Z",
   "location": "Tywyn beach",
   "summary": "Overcast",
   "code": 3,
-  "isDay": false,
-  "tempC": 10.6,
+  "isDay": true,
+  "tempC": 10.7,
   "feelsLikeC": 8.3,
-  "windMph": 9.6,
-  "windDir": "WSW",
-  "gustsMph": 16.6,
-  "humidity": 94,
+  "windMph": 9.8,
+  "windDir": "W",
+  "gustsMph": 17,
+  "humidity": 92,
   "pressureHpa": 1028,
-  "rainChance": 86,
-  "observedLabel": "6:00 am",
+  "rainChance": 84,
+  "observedLabel": "9:00 am",
   "pollen": {
     "label": "Low",
     "species": "grass",
     "grainsM3": 0
   },
   "aqi": {
-    "value": 25,
+    "value": 26,
     "label": "Fair"
   },
   "seaTempC": 9.5,
   "waves": {
     "heightM": 1.04,
-    "periodS": 5.75,
+    "periodS": 5.7,
     "week": [
       {
         "date": "2026-12-09",
@@ -59,35 +59,11 @@
   },
   "hourly": [
     {
-      "timeIso": "2026-12-09T06:00:00.000Z",
-      "label": "6am",
-      "code": 3,
-      "isDay": false,
-      "tempC": 10.6,
-      "rainChance": 86
-    },
-    {
-      "timeIso": "2026-12-09T07:00:00.000Z",
-      "label": "7am",
-      "code": 51,
-      "isDay": false,
-      "tempC": 10.7,
-      "rainChance": 86
-    },
-    {
-      "timeIso": "2026-12-09T08:00:00.000Z",
-      "label": "8am",
-      "code": 51,
-      "isDay": false,
-      "tempC": 10.5,
-      "rainChance": 85
-    },
-    {
       "timeIso": "2026-12-09T09:00:00.000Z",
       "label": "9am",
       "code": 3,
       "isDay": true,
-      "tempC": 10.9,
+      "tempC": 10.7,
       "rainChance": 84
     },
     {
@@ -95,7 +71,7 @@
       "label": "10am",
       "code": 3,
       "isDay": true,
-      "tempC": 10.9,
+      "tempC": 10.8,
       "rainChance": 83
     },
     {
@@ -103,7 +79,7 @@
       "label": "11am",
       "code": 3,
       "isDay": true,
-      "tempC": 11,
+      "tempC": 10.9,
       "rainChance": 81
     },
     {
@@ -111,7 +87,7 @@
       "label": "12pm",
       "code": 3,
       "isDay": true,
-      "tempC": 11,
+      "tempC": 10.9,
       "rainChance": 80
     },
     {
@@ -119,8 +95,32 @@
       "label": "1pm",
       "code": 3,
       "isDay": true,
-      "tempC": 10.9,
+      "tempC": 10.8,
       "rainChance": 82
+    },
+    {
+      "timeIso": "2026-12-09T14:00:00.000Z",
+      "label": "2pm",
+      "code": 3,
+      "isDay": true,
+      "tempC": 10.8,
+      "rainChance": 84
+    },
+    {
+      "timeIso": "2026-12-09T15:00:00.000Z",
+      "label": "3pm",
+      "code": 51,
+      "isDay": true,
+      "tempC": 10.7,
+      "rainChance": 84
+    },
+    {
+      "timeIso": "2026-12-09T16:00:00.000Z",
+      "label": "4pm",
+      "code": 3,
+      "isDay": true,
+      "tempC": 10.7,
+      "rainChance": 78
     }
   ],
   "daily": [
@@ -130,14 +130,14 @@
       "code": 51,
       "summary": "Light drizzle",
       "tempMaxC": 11.2,
-      "tempMinC": 10.5,
+      "tempMinC": 10.4,
       "rainChance": 89,
-      "windMph": 14.5,
+      "windMph": 13.9,
       "windDir": "WSW",
       "sunriseIso": "2026-12-09T08:15:00.000Z",
       "sunsetIso": "2026-12-09T16:02:00.000Z",
-      "uvIndexMax": 0,
-      "precipHours": 4
+      "uvIndexMax": 0.15,
+      "precipHours": 3
     },
     {
       "date": "2026-12-10",
@@ -220,9 +220,9 @@
       "code": 80,
       "summary": "Light showers",
       "tempMaxC": 13.3,
-      "tempMinC": 10.5,
+      "tempMinC": 12.2,
       "rainChance": 71,
-      "windMph": 19.2,
+      "windMph": 18.6,
       "windDir": "SW",
       "sunriseIso": "2026-12-15T08:20:00.000Z",
       "sunsetIso": "2026-12-15T16:01:00.000Z",
@@ -234,15 +234,15 @@
       "label": "Wed 16",
       "code": 80,
       "summary": "Light showers",
-      "tempMaxC": 10.5,
-      "tempMinC": 5.9,
+      "tempMaxC": 12.3,
+      "tempMinC": 7,
       "rainChance": 79,
-      "windMph": 12.5,
-      "windDir": "W",
+      "windMph": 19.7,
+      "windDir": "SW",
       "sunriseIso": "2026-12-16T08:21:00.000Z",
       "sunsetIso": "2026-12-16T16:02:00.000Z",
       "uvIndexMax": 0.4,
-      "precipHours": 18
+      "precipHours": 24
     }
   ]
 }
