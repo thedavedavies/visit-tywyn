@@ -1,19 +1,7 @@
 {
-  "fetchedAt": "2026-12-12T21:08:04.335Z",
+  "fetchedAt": "2026-12-13T00:08:04.006Z",
   "station": "Tywyn",
   "upcoming": [
-    {
-      "type": "low",
-      "timeIso": "2026-12-11T16:18:00.000Z",
-      "timeLabel": "Fri 4:18 pm",
-      "heightM": 1.1854156470595878
-    },
-    {
-      "type": "high",
-      "timeIso": "2026-12-11T21:36:00.000Z",
-      "timeLabel": "Fri 9:36 pm",
-      "heightM": 4.16000711463849
-    },
     {
       "type": "low",
       "timeIso": "2026-12-12T04:35:00.000Z",
@@ -175,6 +163,30 @@
       "timeIso": "2026-12-18T21:55:00.000Z",
       "timeLabel": "Fri 9:55 pm",
       "heightM": 1.437067418829607
+    },
+    {
+      "type": "high",
+      "timeIso": "2026-12-19T03:30:00.000Z",
+      "timeLabel": "Sat 3:30 am",
+      "heightM": 3.558632918519353
+    },
+    {
+      "type": "low",
+      "timeIso": "2026-12-19T10:10:00.000Z",
+      "timeLabel": "Sat 10:10 am",
+      "heightM": 1.5966325342582042
+    },
+    {
+      "type": "high",
+      "timeIso": "2026-12-19T15:58:00.000Z",
+      "timeLabel": "Sat 3:58 pm",
+      "heightM": 3.999840827564805
+    },
+    {
+      "type": "low",
+      "timeIso": "2026-12-19T23:07:00.000Z",
+      "timeLabel": "Sat 11:07 pm",
+      "heightM": 1.3452937420321462
     }
   ]
 }
