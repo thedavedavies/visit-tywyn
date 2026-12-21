@@ -1,85 +1,69 @@
 {
-  "fetchedAt": "2026-12-20T21:38:08.159Z",
+  "fetchedAt": "2026-12-21T00:08:25.102Z",
   "location": "Tywyn beach",
-  "summary": "Mainly clear",
-  "code": 1,
+  "summary": "Partly cloudy",
+  "code": 2,
   "isDay": false,
-  "tempC": 7.4,
+  "tempC": 6.5,
   "feelsLikeC": 3.4,
-  "windMph": 10.7,
-  "windDir": "NNW",
-  "gustsMph": 20.1,
-  "humidity": 75,
+  "windMph": 6.3,
+  "windDir": "WNW",
+  "gustsMph": 11.2,
+  "humidity": 78,
   "pressureHpa": 1010,
-  "rainChance": null,
-  "observedLabel": "9:30 pm",
+  "rainChance": 0,
+  "observedLabel": "12:00 am",
   "pollen": {
     "label": "Low",
     "species": "grass",
     "grainsM3": 0
   },
   "aqi": {
-    "value": 26,
+    "value": 25,
     "label": "Fair"
   },
   "seaTempC": 8.8,
   "waves": {
-    "heightM": 1.32,
-    "periodS": 6.35,
+    "heightM": 1.02,
+    "periodS": 6.8,
     "week": [
       {
-        "date": "2026-12-20",
-        "heightM": 2.34
-      },
-      {
         "date": "2026-12-21",
-        "heightM": 1.74
+        "heightM": 1.72
       },
       {
         "date": "2026-12-22",
-        "heightM": 1.74
+        "heightM": 1.76
       },
       {
         "date": "2026-12-23",
-        "heightM": 2.34
+        "heightM": 2.3
       },
       {
         "date": "2026-12-24",
-        "heightM": 1.88
+        "heightM": 2.18
       },
       {
         "date": "2026-12-25",
-        "heightM": 2.38
+        "heightM": 2.84
       },
       {
         "date": "2026-12-26",
-        "heightM": 2.32
+        "heightM": 3.14
+      },
+      {
+        "date": "2026-12-27",
+        "heightM": 3.56
       }
     ]
   },
   "hourly": [
     {
-      "timeIso": "2026-12-20T22:00:00.000Z",
-      "label": "10pm",
-      "code": 2,
-      "isDay": false,
-      "tempC": 7.1,
-      "rainChance": 0
-    },
-    {
-      "timeIso": "2026-12-20T23:00:00.000Z",
-      "label": "11pm",
-      "code": 3,
-      "isDay": false,
-      "tempC": 6.3,
-      "rainChance": 0
-    },
-    {
       "timeIso": "2026-12-21T00:00:00.000Z",
       "label": "12am",
-      "code": 3,
+      "code": 2,
       "isDay": false,
-      "tempC": 7.6,
+      "tempC": 6.5,
       "rainChance": 0
     },
     {
@@ -87,7 +71,7 @@
       "label": "1am",
       "code": 3,
       "isDay": false,
-      "tempC": 6.8,
+      "tempC": 6.6,
       "rainChance": 0
     },
     {
@@ -95,7 +79,7 @@
       "label": "2am",
       "code": 3,
       "isDay": false,
-      "tempC": 4.4,
+      "tempC": 5.3,
       "rainChance": 0
     },
     {
@@ -103,7 +87,7 @@
       "label": "3am",
       "code": 3,
       "isDay": false,
-      "tempC": 6.4,
+      "tempC": 7,
       "rainChance": 0
     },
     {
@@ -111,58 +95,59 @@
       "label": "4am",
       "code": 3,
       "isDay": false,
-      "tempC": 7.5,
-      "rainChance": 15
+      "tempC": 7.6,
+      "rainChance": 21
     },
     {
       "timeIso": "2026-12-21T05:00:00.000Z",
       "label": "5am",
       "code": 3,
       "isDay": false,
-      "tempC": 7.4,
-      "rainChance": 35
+      "tempC": 7.3,
+      "rainChance": 50
+    },
+    {
+      "timeIso": "2026-12-21T06:00:00.000Z",
+      "label": "6am",
+      "code": 51,
+      "isDay": false,
+      "tempC": 5.8,
+      "rainChance": 73
+    },
+    {
+      "timeIso": "2026-12-21T07:00:00.000Z",
+      "label": "7am",
+      "code": 51,
+      "isDay": false,
+      "tempC": 5.5,
+      "rainChance": 86
     }
   ],
   "daily": [
     {
-      "date": "2026-12-20",
-      "label": "Sun 20",
-      "code": 61,
-      "summary": "Light rain",
-      "tempMaxC": 8.6,
-      "tempMinC": 2.3,
-      "rainChance": 94,
-      "windMph": 22.4,
-      "windDir": "NNW",
-      "sunriseIso": "2026-12-20T08:24:00.000Z",
-      "sunsetIso": "2026-12-20T16:03:00.000Z",
-      "uvIndexMax": 0.15,
-      "precipHours": 6
-    },
-    {
       "date": "2026-12-21",
       "label": "Mon 21",
-      "code": 61,
-      "summary": "Light rain",
-      "tempMaxC": 9.9,
-      "tempMinC": 4.4,
+      "code": 63,
+      "summary": "Rain",
+      "tempMaxC": 9.4,
+      "tempMinC": 5.3,
       "rainChance": 100,
-      "windMph": 21,
-      "windDir": "W",
+      "windMph": 21.5,
+      "windDir": "WNW",
       "sunriseIso": "2026-12-21T08:25:00.000Z",
       "sunsetIso": "2026-12-21T16:03:00.000Z",
       "uvIndexMax": 0.15,
-      "precipHours": 11
+      "precipHours": 10
     },
     {
       "date": "2026-12-22",
       "label": "Tue 22",
-      "code": 51,
-      "summary": "Light drizzle",
-      "tempMaxC": 8.1,
-      "tempMinC": 5.8,
-      "rainChance": 84,
-      "windMph": 19.5,
+      "code": 3,
+      "summary": "Overcast",
+      "tempMaxC": 8.4,
+      "tempMinC": 5.7,
+      "rainChance": 90,
+      "windMph": 18.8,
       "windDir": "WNW",
       "sunriseIso": "2026-12-22T08:25:00.000Z",
       "sunsetIso": "2026-12-22T16:04:00.000Z",
@@ -172,31 +157,31 @@
     {
       "date": "2026-12-23",
       "label": "Wed 23",
-      "code": 55,
-      "summary": "Heavy drizzle",
-      "tempMaxC": 11.4,
+      "code": 53,
+      "summary": "Drizzle",
+      "tempMaxC": 11.6,
       "tempMinC": 6.4,
-      "rainChance": 90,
-      "windMph": 22.6,
+      "rainChance": 88,
+      "windMph": 22.4,
       "windDir": "WSW",
       "sunriseIso": "2026-12-23T08:26:00.000Z",
       "sunsetIso": "2026-12-23T16:04:00.000Z",
-      "uvIndexMax": 1,
-      "precipHours": 12
+      "uvIndexMax": 0.95,
+      "precipHours": 9
     },
     {
       "date": "2026-12-24",
       "label": "Thu 24",
       "code": 61,
       "summary": "Light rain",
-      "tempMaxC": 12.7,
-      "tempMinC": 10.2,
-      "rainChance": 67,
-      "windMph": 18.1,
+      "tempMaxC": 12.8,
+      "tempMinC": 9.9,
+      "rainChance": 69,
+      "windMph": 21.9,
       "windDir": "SW",
       "sunriseIso": "2026-12-24T08:26:00.000Z",
       "sunsetIso": "2026-12-24T16:05:00.000Z",
-      "uvIndexMax": 0.65,
+      "uvIndexMax": 0.3,
       "precipHours": 24
     },
     {
@@ -204,45 +189,60 @@
       "label": "Fri 25",
       "code": 63,
       "summary": "Rain",
-      "tempMaxC": 12.8,
-      "tempMinC": 12.1,
-      "rainChance": 82,
-      "windMph": 20.8,
+      "tempMaxC": 13.1,
+      "tempMinC": 9.8,
+      "rainChance": 90,
+      "windMph": 23.9,
       "windDir": "SW",
       "sunriseIso": "2026-12-25T08:26:00.000Z",
       "sunsetIso": "2026-12-25T16:06:00.000Z",
-      "uvIndexMax": 0.3,
+      "uvIndexMax": 0.2,
       "precipHours": 24
     },
     {
       "date": "2026-12-26",
       "label": "Sat 26",
-      "code": 63,
-      "summary": "Rain",
-      "tempMaxC": 12.2,
-      "tempMinC": 7.5,
-      "rainChance": 87,
-      "windMph": 25.1,
+      "code": 53,
+      "summary": "Drizzle",
+      "tempMaxC": 9.8,
+      "tempMinC": 6.6,
+      "rainChance": 94,
+      "windMph": 26.2,
       "windDir": "W",
       "sunriseIso": "2026-12-26T08:27:00.000Z",
       "sunsetIso": "2026-12-26T16:06:00.000Z",
-      "uvIndexMax": 0.3,
-      "precipHours": 15
+      "uvIndexMax": 0.35,
+      "precipHours": 24
     },
     {
       "date": "2026-12-27",
       "label": "Sun 27",
-      "code": 51,
-      "summary": "Light drizzle",
+      "code": 55,
+      "summary": "Heavy drizzle",
       "tempMaxC": 10.3,
-      "tempMinC": 9.3,
-      "rainChance": 69,
-      "windMph": 24.4,
-      "windDir": "WSW",
+      "tempMinC": 7.2,
+      "rainChance": 80,
+      "windMph": 21.6,
+      "windDir": "W",
       "sunriseIso": "2026-12-27T08:27:00.000Z",
       "sunsetIso": "2026-12-27T16:07:00.000Z",
-      "uvIndexMax": 0.7,
-      "precipHours": 12
+      "uvIndexMax": 0.9,
+      "precipHours": 18
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Mon 28",
+      "code": 53,
+      "summary": "Drizzle",
+      "tempMaxC": 10.1,
+      "tempMinC": 5.6,
+      "rainChance": 83,
+      "windMph": 20.1,
+      "windDir": "W",
+      "sunriseIso": "2026-12-28T08:27:00.000Z",
+      "sunsetIso": "2026-12-28T16:08:00.000Z",
+      "uvIndexMax": 1,
+      "precipHours": 24
     }
   ]
 }
