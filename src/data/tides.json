@@ -1,13 +1,7 @@
 {
-  "fetchedAt": "2026-12-25T12:08:14.824Z",
+  "fetchedAt": "2026-12-25T15:08:10.556Z",
   "station": "Tywyn",
   "upcoming": [
-    {
-      "type": "high",
-      "timeIso": "2026-12-24T08:00:00.000Z",
-      "timeLabel": "Thu 8:00 am",
-      "heightM": 4.8802497222024686
-    },
     {
       "type": "low",
       "timeIso": "2026-12-24T15:10:00.000Z",
