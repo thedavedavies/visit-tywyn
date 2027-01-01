@@ -15,8 +15,8 @@
 	"_example": {
 		"title": "Tywyn Example Event",
 		"summary": "A short summary for the event card.",
-		"start_date": "2026-07-18",
-		"end_date": "2026-07-18",
+		"start_date": "2027-07-17",
+		"end_date": "2027-07-17",
 		"start_time": "11:00",
 		"end_time": "16:00",
 		"location": "Tywyn Promenade",
@@ -31,48 +31,101 @@
 		{
 			"title": "New Year's Day Dip",
 			"summary": "Start the year with a bracing dip in the sea, as hardy locals and visitors brave the cold to welcome in January.",
-			"start_date": "2026-01-01"
+			"start_date": "2027-01-01"
+		},
+		{
+			"title": "Winter Run to the Castle",
+			"summary": "Runners leave Aberdyfi early for a 42-mile winter ultra up the coast path to Harlech, passing along Tywyn seafront on the way. A marathon option finishes in Barmouth.",
+			"start_date": "2027-01-16",
+			"location": "Neuadd Dyfi, Aberdyfi",
+			"locality": "Aberdyfi",
+			"external_url": "https://www.codrc.co.uk/e/the-winter-run-to-the-castle-ultra-12071",
+			"external_label": "Race details and entries"
+		},
+		{
+			"title": "Winterstock",
+			"summary": "An indoor winter festival at Tywyn's Magic Lantern cinema, with festival films, live music, DJs, silent discos and spoken word from noon to midnight. Dress up as you would for a summer festival. It is rated 15.",
+			"start_date": "2027-01-23",
+			"start_time": "12:00",
+			"location": "Magic Lantern, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://tywyncinema.co.uk/MagicLantern.dll/WhatsOn?f=1612601",
+			"external_label": "Book at the Magic Lantern"
 		},
 		{
 			"title": "Aberdovey Panto",
-			"summary": "A much-loved start to the year, with a family pantomime staged by local performers at Aberdyfi's Neuadd Dyfi.",
-			"start_date": "2026-01-01",
-			"month_only": true,
+			"summary": "The Aberdyfi Players stage Beauty and the Beast for their 32nd family pantomime, with local performers over two weekends at Aberdyfi's Neuadd Dyfi.",
+			"start_date": "2027-01-29",
 			"location": "Neuadd Dyfi, Aberdyfi",
-			"locality": "Aberdyfi"
+			"locality": "Aberdyfi",
+			"end_date": "2027-02-06",
+			"dates": ["2027-01-29", "2027-01-30", "2027-02-05", "2027-02-06"],
+			"external_url": "https://aberdyfiplayers.littleboxoffice.com/browse",
+			"external_label": "Book panto tickets"
 		},
 		{
 			"title": "Winter Wildlife Walks",
 			"summary": "Guided winter walks through the Dyfi Biosphere, looking out for the wildlife and plant life of the estuary and valley.",
-			"start_date": "2026-02-01",
+			"start_date": "2027-02-01",
 			"month_only": true,
 			"location": "Dyfi Biosphere"
 		},
 		{
+			"title": "Robin Hood: The Mach Panto",
+			"summary": "Machynlleth's community pantomime returns after a three-year break, with evening shows at Y Plas and a family matinee on the Saturday.",
+			"start_date": "2027-02-11",
+			"end_date": "2027-02-13",
+			"dates": ["2027-02-11", "2027-02-12", "2027-02-13"],
+			"location": "Y Plas, Machynlleth",
+			"locality": "Machynlleth",
+			"external_url": "https://www.trybooking.com/uk/HJOX",
+			"external_label": "Book panto tickets"
+		},
+		{
 			"title": "Valentine's at The Magic Lantern",
 			"summary": "A romantic evening at Tywyn's independent Magic Lantern cinema, with themed screenings and a few special treats.",
-			"start_date": "2026-02-14",
+			"start_date": "2027-02-01",
 			"location": "Magic Lantern, Tywyn",
-			"locality": "Tywyn"
+			"locality": "Tywyn",
+			"month_only": true
+		},
+		{
+			"title": "St David's Day Train",
+			"summary": "The Talyllyn Railway brings out its vintage carriages for a special train on the Sunday before St David's Day, with traditional Welsh treats in the station cafes.",
+			"start_date": "2027-02-28",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/st-davids-day-5zrmkfq",
+			"external_label": "Book with the Talyllyn Railway"
 		},
 		{
 			"title": "St David's Day Celebrations",
 			"summary": "Wales marks its national day with parades, music and cultural events in honour of Dewi Sant, the country's patron saint.",
-			"start_date": "2026-03-01",
+			"start_date": "2027-03-01",
 			"location": "Tywyn & Aberdyfi"
+		},
+		{
+			"title": "International Women's Day on the Talyllyn Railway",
+			"summary": "A special train with an all-woman crew runs from Tywyn Wharf to Abergynolwyn, where you can meet some of the women who volunteer on the railway and hear about what they do.",
+			"start_date": "2027-03-07",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/international-womens-day-m4ja5zj",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "Easter Bunny Visit",
+			"summary": "Take the train to Abergynolwyn on Easter Sunday to meet the Easter Bunny, hunt for eggs along the trail and join in with crafts at the station.",
+			"start_date": "2027-03-28",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/easter-bunny-visit-6xph03p",
+			"external_label": "Book with the Talyllyn Railway"
 		},
 		{
 			"title": "Spring Craft Fair",
 			"summary": "Pick up handmade crafts, art and gifts from makers across the area at this spring fair in Aberdyfi's Neuadd Dyfi.",
-			"start_date": "2026-03-01",
-			"month_only": true,
-			"location": "Neuadd Dyfi, Aberdyfi",
-			"locality": "Aberdyfi"
-		},
-		{
-			"title": "Aberdyfi Half Marathon",
-			"summary": "A spring half marathon starting and finishing at Neuadd Dyfi, with a scenic route out along the Dyfi valley.",
-			"start_date": "2026-04-01",
+			"start_date": "2027-03-01",
 			"month_only": true,
 			"location": "Neuadd Dyfi, Aberdyfi",
 			"locality": "Aberdyfi"
@@ -80,75 +133,224 @@
 		{
 			"title": "Easter Open Day",
 			"summary": "A family-friendly Easter open day at Aberdyfi's RNLI lifeboat station, with the chance to meet the volunteer crew.",
-			"start_date": "2026-04-01",
+			"start_date": "2027-03-01",
 			"month_only": true,
 			"location": "Aberdyfi Lifeboat Station",
 			"locality": "Aberdyfi"
 		},
 		{
 			"title": "Dafad Goch Soapbox Race",
-			"summary": "Home-built soapbox carts hurtle down Aberdyfi's steep Copperhill Street in this fun and slightly chaotic spectacle.",
-			"start_date": "2026-04-05",
+			"summary": "Home-built soapbox carts hurtle down Aberdyfi's steep Copperhill Street in this fun and slightly chaotic charity event. The first race, on Easter Sunday 2026, had 22 carts, drew around 8,000 people and raised £4,500 for charity. Easter Sunday is 28 March in 2027.",
+			"start_date": "2027-03-01",
 			"location": "Copperhill Street, Aberdyfi",
-			"locality": "Aberdyfi"
+			"locality": "Aberdyfi",
+			"month_only": true,
+			"external_url": "https://www.dafadgoch.co.uk/"
+		},
+		{
+			"title": "Victorian Train Days",
+			"summary": "Ride in the Talyllyn Railway's original 1860s carriages behind one of its two original engines, on selected Sundays through April and May. Trains leave Tywyn Wharf at 11am and 2.10pm.",
+			"start_date": "2027-04-11",
+			"end_date": "2027-05-23",
+			"dates": ["2027-04-11", "2027-04-18", "2027-04-25", "2027-05-02", "2027-05-09", "2027-05-23"],
+			"start_time": "11:00",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/victorian-train-day-1kexd05",
+			"external_label": "Book with the Talyllyn Railway"
+		},
+		{
+			"title": "Aberdyfi Half Marathon",
+			"summary": "A tough trail half marathon with 850m of climbing, starting and finishing at Neuadd Dyfi and heading out into the hills above the Dyfi.",
+			"start_date": "2027-04-17",
+			"location": "Neuadd Dyfi, Aberdyfi",
+			"locality": "Aberdyfi",
+			"start_time": "10:00",
+			"external_url": "https://www.weswimrun.org/dyfi-half.html",
+			"external_label": "Race details and entries"
 		},
 		{
 			"title": "Tywyn Light Fest",
-			"summary": "Tywyn's seafront comes alive over two days with light installations, live music and family entertainment on the Promenade.",
-			"start_date": "2026-04-11",
-			"end_date": "2026-04-12",
+			"summary": "Light installations, live music, a lantern parade and family entertainment on Tywyn Promenade, run by the volunteers of Tywyn Events Organisation.",
+			"start_date": "2027-04-01",
 			"location": "Tywyn Promenade",
-			"locality": "Tywyn"
-		},
-		{
-			"title": "Slip to the Brit",
-			"summary": "A fun run along the beach from Tywyn to Aberdyfi, raising money for the Search and Rescue Dog Association.",
-			"start_date": "2026-05-02",
-			"location": "Tywyn to Aberdyfi"
+			"locality": "Tywyn",
+			"month_only": true
 		},
 		{
 			"title": "Machynlleth Comedy Festival",
 			"summary": "Three days of stand-up in nearby Machynlleth, with a line-up mixing well-known names and rising comedy talent.",
-			"start_date": "2026-05-01",
-			"end_date": "2026-05-03",
+			"start_date": "2027-04-30",
+			"end_date": "2027-05-02",
 			"location": "Machynlleth",
-			"locality": "Machynlleth"
+			"locality": "Machynlleth",
+			"external_url": "https://machcomedyfest.co.uk/",
+			"external_label": "Festival website and tickets"
 		},
 		{
 			"title": "Yarn Bombing Llwyngwril",
 			"summary": "The knitters of Llwyngwril cover their village in colourful, often witty yarn-bombed displays right through the summer.",
-			"start_date": "2026-05-01",
-			"end_date": "2026-09-30",
+			"start_date": "2027-05-01",
+			"end_date": "2027-09-30",
 			"month_only": true,
 			"location": "Llwyngwril",
 			"locality": "Llwyngwril",
 			"internal_url": "/events/yarn-bombing-llwyngwril/"
 		},
 		{
+			"title": "Heart of Gold Gala",
+			"summary": "A two-day gala weekend on the Talyllyn Railway, with the full programme still to be announced.",
+			"start_date": "2027-05-15",
+			"end_date": "2027-05-16",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/heart-of-gold-gala-xqspnq3",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "Sunset Specials",
+			"summary": "Evening steam trains leave Tywyn Wharf at 6.30pm for Abergynolwyn, with about an hour at the station and its cafe before the ride back at dusk. Two trains run around the late May bank holiday, on a Sunday and a Wednesday.",
+			"start_date": "2027-05-30",
+			"end_date": "2027-06-02",
+			"dates": ["2027-05-30", "2027-06-02"],
+			"start_time": "18:30",
+			"end_time": "21:30",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/sunset-specials-9ympfge",
+			"external_label": "Book with the Talyllyn Railway"
+		},
+		{
+			"title": "Slip to the Brit",
+			"summary": "A charity race along the sand from Tywyn to the Britannia Inn in Aberdyfi, open to runners, walkers, dogs, bikes and even horses. It raises money for Wales Air Ambulance and the Search and Rescue Dog Association.",
+			"start_date": "2027-05-01",
+			"location": "Tywyn to Aberdyfi",
+			"month_only": true
+		},
+		{
+			"title": "The Gin Train",
+			"summary": "An evening steam train with Welsh gin tastings and stories from Dyfi Distillery along the way. Places have to be booked ahead, and the time and price are still to be announced.",
+			"start_date": "2027-06-03",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/the-gin-train-r0h688p",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "Three Peaks Yacht Race",
+			"summary": "The 50th anniversary race from Barmouth to Fort William, in which crews sail up the coast and run up the highest mountains in Wales, England and Scotland on the way.",
+			"start_date": "2027-06-12",
+			"location": "Barmouth Harbour",
+			"locality": "Barmouth",
+			"external_url": "https://www.threepeaksyachtrace.co.uk/",
+			"external_label": "Race website"
+		},
+		{
 			"title": "Aberdyfi Kite Festival",
 			"summary": "Colourful kites of all shapes and sizes take to the skies above Aberdyfi's wide sandy beach.",
-			"start_date": "2026-06-27",
-			"end_date": "2026-06-28",
+			"start_date": "2027-06-01",
 			"location": "Aberdyfi Beach",
 			"locality": "Aberdyfi",
-			"internal_url": "/events/aberdyfi-kite-festival/"
+			"internal_url": "/events/aberdyfi-kite-festival/",
+			"month_only": true
 		},
 		{
 			"title": "Talyllyn Beer Festival",
-			"summary": "A weekend of real ale, live music and steam trains on the historic Talyllyn Railway.",
-			"start_date": "2026-07-03",
-			"end_date": "2026-07-05",
+			"summary": "A weekend of real ale, cider, live music and steam trains at Tywyn Wharf station. The festival is free to get into, and the cafe stays open late on the Friday and Saturday.",
+			"start_date": "2027-07-02",
+			"end_date": "2027-07-04",
 			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn"
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/beer-festival-erpk7bd",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "Dyfi Aquathlon",
+			"summary": "A 13km swim in the Dyfi followed by a 13km trail run back to Aberdyfi along the Wales Coast Path.",
+			"start_date": "2027-07-04",
+			"location": "Aberdyfi",
+			"locality": "Aberdyfi",
+			"external_url": "https://www.weswimrun.org/dyfi-aquathlon.html",
+			"external_label": "Race details and entries"
+		},
+		{
+			"title": "Eliminator Swimrun Aberdyfi",
+			"summary": "Swimrunners race repeated laps at Aberdyfi, with about 2.6km of running and 1km of swimming each time round.",
+			"start_date": "2027-07-10",
+			"location": "Aberdyfi",
+			"locality": "Aberdyfi",
+			"external_url": "https://www.weswimrun.org/aberdyfi1.html",
+			"external_label": "Race details and entries"
+		},
+		{
+			"title": "National Eisteddfod of Wales",
+			"summary": "Wales's biggest cultural festival comes to the banks of the Dyfi for eight days of music, poetry, dance, theatre and competitions, mostly in Welsh. Tywyn and Aberdyfi are part of the host area, so book somewhere to stay early.",
+			"start_date": "2027-07-31",
+			"end_date": "2027-08-07",
+			"location": "Cemaes, near Machynlleth",
+			"locality": "Cemaes",
+			"external_url": "https://eisteddfod.wales/festival/2027",
+			"external_label": "Eisteddfod website"
 		},
 		{
 			"title": "Aberdovey Regatta",
-			"summary": "Dovey Yacht Club's flagship sailing fortnight on the Dyfi estuary, opening with a regatta day and continuing with dinghy racing and evening socials.",
-			"start_date": "2026-07-20",
-			"end_date": "2026-08-02",
+			"summary": "Dovey Yacht Club's sailing fortnight on the Dyfi estuary in late July and early August, opening with a regatta day and continuing with dinghy racing and evening socials.",
+			"start_date": "2027-07-01",
 			"month_only": true,
 			"location": "Dovey Yacht Club, Aberdyfi",
 			"locality": "Aberdyfi"
+		},
+		{
+			"title": "Sunset Specials in August",
+			"summary": "Evening steam trains leave Tywyn Wharf at 6.30pm for Abergynolwyn, with about an hour at the station and its cafe before the ride back at dusk. They run every Wednesday and Sunday through August.",
+			"start_date": "2027-08-01",
+			"end_date": "2027-08-29",
+			"dates": [
+				"2027-08-01",
+				"2027-08-04",
+				"2027-08-08",
+				"2027-08-11",
+				"2027-08-15",
+				"2027-08-18",
+				"2027-08-22",
+				"2027-08-25",
+				"2027-08-29"
+			],
+			"start_time": "18:30",
+			"end_time": "21:30",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/sunset-specials-9ympfge",
+			"external_label": "Book with the Talyllyn Railway"
+		},
+		{
+			"title": "Talyllyn Summer Beer Festival",
+			"summary": "The railway's second beer festival of the summer, with Welsh and Shropshire ales, cider and gin at Tywyn Wharf and live music on the Saturday evening. It is free to get into.",
+			"start_date": "2027-08-06",
+			"end_date": "2027-08-08",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/summer-beer-festival-gc9gdva",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "The Floral Train",
+			"summary": "An evening train up the valley decorated with local flowers, run with Tywyn Floral Society. It leaves Tywyn Wharf at 7.30pm.",
+			"start_date": "2027-08-10",
+			"start_time": "19:30",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/the-floral-train-53ftmj2",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "Run to the Castle",
+			"summary": "The summer edition of the 42-mile ultra from Aberdyfi to Harlech, which passes along Tywyn seafront in the morning. A marathon option finishes in Barmouth.",
+			"start_date": "2027-08-14",
+			"location": "Neuadd Dyfi, Aberdyfi",
+			"locality": "Aberdyfi",
+			"external_url": "https://www.codrc.co.uk/e/run-to-the-castle-ultra-12257",
+			"external_label": "Race details and entries"
 		},
 		{
 			"title": "Race the Train",
@@ -161,568 +363,260 @@
 			"external_label": "Race details and entries"
 		},
 		{
+			"title": "Land Rover Rally",
+			"summary": "Owners bring their Land Rovers to Tywyn Wharf station for the day, and are happy to talk about them. It is free to visit, and King's Cafe opens at 8am for breakfast.",
+			"start_date": "2027-08-29",
+			"start_time": "10:00",
+			"end_time": "16:00",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/land-rover-rally-846hy64",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
 			"title": "Aberdyfi Food Festival",
 			"summary": "A celebration of local food and drink in Aberdyfi, bringing together producers, street food and live music.",
-			"start_date": "2026-08-16",
+			"start_date": "2027-08-01",
 			"location": "Aberdyfi",
-			"locality": "Aberdyfi"
+			"locality": "Aberdyfi",
+			"month_only": true,
+			"external_url": "https://aberdyfi-council.wales/aberdovey-food-festival/",
+			"external_label": "Details from Aberdyfi Community Council"
 		},
 		{
 			"title": "DoveyFest",
-			"summary": "A relaxed community festival around Aberdyfi's wharf, with craft stalls, family activities and live entertainment.",
-			"start_date": "2026-08-28",
-			"end_date": "2026-08-31",
+			"summary": "A relaxed community festival around Aberdyfi's wharf over the August bank holiday weekend, with craft stalls, family activities and live entertainment.",
+			"start_date": "2027-08-01",
 			"location": "Aberdyfi Wharf",
-			"locality": "Aberdyfi"
+			"locality": "Aberdyfi",
+			"month_only": true
 		},
 		{
 			"title": "Tywyn Live",
-			"summary": "A free, all-day celebration of live music on Tywyn's seafront, with a line-up spanning jazz, rock, indie and live beats.",
-			"start_date": "2026-08-30",
-			"start_time": "12:00",
-			"end_time": "23:00",
+			"summary": "A free day of live music on Tywyn's seafront over the August bank holiday weekend, with a line-up spanning jazz, rock, indie and live beats.",
+			"start_date": "2027-08-01",
 			"location": "Tywyn Promenade",
 			"locality": "Tywyn",
-			"internal_url": "/events/tywyn-live/"
-		},
-		{
-			"title": "Tom Rolt Steam and Vehicle Rally",
-			"summary": "A vintage vehicle and steam rally at the Talyllyn Railway in memory of preservationist Tom Rolt, with classic cars, traction engines and veteran transport.",
-			"start_date": "2026-08-01",
-			"month_only": true,
-			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn"
-		},
-		{
-			"title": "Barmouth Walking Festival",
-			"summary": "A programme of guided walks exploring the coast, hills and history around nearby Barmouth.",
-			"start_date": "2026-09-12",
-			"end_date": "2026-09-21",
-			"location": "Barmouth",
-			"locality": "Barmouth"
+			"internal_url": "/events/tywyn-live/",
+			"month_only": true
 		},
 		{
 			"title": "Talyllyn Railway Heritage Weekend",
 			"summary": "A heritage weekend on the Talyllyn Railway, with period trains and talks on the line's history and its rescue by the writer Tom Rolt.",
-			"start_date": "2026-09-12",
-			"end_date": "2026-09-13",
+			"start_date": "2027-09-11",
+			"end_date": "2027-09-12",
 			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn"
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/heritage-weekend-vje8058",
+			"external_label": "Details from the Talyllyn Railway"
+		},
+		{
+			"title": "Victorian Train Days in September",
+			"summary": "The Talyllyn Railway's original 1860s carriages and engines come back out for two September Sundays. Trains leave Tywyn Wharf at 11am and 2.10pm.",
+			"start_date": "2027-09-19",
+			"end_date": "2027-09-26",
+			"dates": ["2027-09-19", "2027-09-26"],
+			"start_time": "11:00",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/victorian-train-day-1kexd05",
+			"external_label": "Book with the Talyllyn Railway"
+		},
+		{
+			"title": "Barmouth Walking Festival",
+			"summary": "A programme of guided walks exploring the coast, hills and history around nearby Barmouth.",
+			"start_date": "2027-09-01",
+			"location": "Barmouth",
+			"locality": "Barmouth",
+			"month_only": true,
+			"external_url": "https://www.barmouthwalkingfestival.co.uk/",
+			"external_label": "Festival website"
 		},
 		{
 			"title": "Aberystwyth Comedy Festival",
 			"summary": "A weekend of live stand-up across venues in the lively seaside town of Aberystwyth.",
-			"start_date": "2026-10-02",
-			"end_date": "2026-10-04",
+			"start_date": "2027-10-01",
+			"end_date": "2027-10-03",
 			"location": "Aberystwyth",
-			"locality": "Aberystwyth"
-		},
-		{
-			"title": "Halloween Crafternoon",
-			"summary": "An afternoon of spooky crafts for younger children at the Trefeddian, part of the hotel's half-term programme by the sea.",
-			"start_date": "2026-10-28",
-			"location": "Trefeddian Hotel, Aberdyfi",
-			"locality": "Aberdyfi",
-			"tags": ["halloween"],
-			"external_url": "https://trefwales.com/blog/post/half-term-happiness",
-			"external_label": "Trefeddian half-term events"
-		},
-		{
-			"title": "Kids Halloween Disco at The Neptune",
-			"summary": "An hour of Halloween games, music and dancing for little ones in the Neptune's Mermaid Lounge.",
-			"start_date": "2026-10-29",
-			"start_time": "19:00",
-			"end_time": "20:00",
-			"location": "The Neptune, Tywyn",
-			"locality": "Tywyn",
-			"tags": ["halloween"],
-			"external_url": "https://www.facebook.com/photo/?fbid=1722096123248921&set=a.1537293171729218",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Halloween at the Peniarth Arms",
-			"summary": "Creepy pancake breakfasts for children across the weekend, with free live entertainment and a Halloween night at the pub on the Saturday.",
-			"start_date": "2026-10-29",
-			"end_date": "2026-11-01",
-			"location": "Peniarth Arms, Bryncrug",
-			"locality": "Bryncrug",
-			"internal_url": "/eating/peniarth-arms-at-bryncrug/",
-			"tags": ["halloween"],
-			"external_url": "https://www.facebook.com/photo/?fbid=1753535890109616&set=pcb.1753535970109608",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Halloween Cupcake Workshop",
-			"summary": "Children aged 6 to 12 decorate four Halloween cupcakes to take home, learning a different technique with each one. Places are limited and booked ahead.",
-			"start_date": "2026-10-30",
-			"start_time": "14:00",
-			"end_time": "15:30",
-			"location": "Machynlleth Library",
-			"locality": "Machynlleth",
-			"tags": ["halloween"],
-			"external_url": "https://www.facebook.com/photo/?fbid=122201100824794097&set=gm.4543854979225705&idorvanity=1894446697499893",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Carnevil Family Halloween Party",
-			"summary": "A family Halloween party at Neuadd Pendre, back for a second year after a popular first outing. Entry is on the door.",
-			"start_date": "2026-10-30",
-			"start_time": "18:00",
-			"location": "Neuadd Pendre, Tywyn",
-			"locality": "Tywyn",
-			"tags": ["halloween"],
-			"external_url": "https://www.facebook.com/photo/?fbid=122180849648898929&set=a.122121447104898929",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Halloween Fireworks on the Seafront",
-			"summary": "The summer's postponed fireworks finally get their night, rounding off Halloween with a display over the beach once the trick-or-treating is done. The start time is approximate and depends on conditions on the night.",
-			"start_date": "2026-10-31",
-			"start_time": "20:00",
-			"location": "Tywyn Seafront, near Rock Island",
-			"locality": "Tywyn",
-			"tags": ["halloween", "fireworks"],
-			"external_url": "https://www.facebook.com/photo/?fbid=1166827562544385&set=a.294012699825880",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Christmas Craft Fair at Y Ganolfan",
-			"summary": "An early start on Christmas shopping at Y Ganolfan, with handmade stalls and refreshments. Proceeds are split between the hall and the British Heart Foundation.",
-			"start_date": "2026-10-31",
-			"start_time": "11:00",
-			"end_time": "15:00",
-			"location": "Y Ganolfan, Bryncrug",
-			"locality": "Bryncrug",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Aberdyfi Bonfire Night",
-			"summary": "The closest big display to Tywyn, on the beach behind the fire station. There is a delicious hog roast and a great bonfire from 6pm, the fireworks start once it is properly dark, and entry is free with buckets going round for the fire service.",
-			"start_date": "2026-11-08",
-			"start_time": "18:00",
-			"location": "The beach behind Aberdyfi Fire Station",
-			"locality": "Aberdyfi",
-			"tags": ["fireworks"],
-			"external_url": "https://www.facebook.com/photo/?fbid=1542436631022774&set=a.178530304080087",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Aberdovey Christmas Market",
-			"summary": "Aberdyfi Community Council's Christmas fair, a morning of festive stalls at Neuadd Dyfi.",
-			"start_date": "2026-12-12",
-			"start_time": "10:00",
-			"end_time": "13:00",
-			"location": "Neuadd Dyfi, Aberdyfi",
-			"locality": "Aberdyfi",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Tywyn Christmas Market and Lights Switch-On",
-			"summary": "A street market sets up on the High Street from 9am and an indoor craft market opens at the leisure centre at 10am, with food and drink stalls and local musicians playing all afternoon. The Christmas tree lights are switched on at 5.30pm, and Santa's grotto opens at 6pm. Part of the High Street east of the Spar is closed to traffic from 6am to 8pm.",
-			"start_date": "2026-11-14",
-			"start_time": "09:00",
-			"end_time": "20:00",
-			"location": "Tywyn High Street and Leisure Centre",
-			"locality": "Tywyn",
-			"tags": ["christmas"],
-			"external_url": "https://www.facebook.com/photo/?fbid=1458692843052530&set=a.270057245249435",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Festive Menu at Proper Gander",
-			"summary": "Proper Gander runs a two or three course festive menu through the season, for Christmas meals out, work parties and get-togethers. Parties of six or more pre-order, and a £10 per person non-refundable deposit is taken when you book.",
-			"start_date": "2026-11-15",
-			"end_date": "2026-12-20",
-			"location": "Proper Gander, Tywyn",
-			"locality": "Tywyn",
-			"internal_url": "/eating/proper-gander/",
-			"tags": ["christmas", "menu"],
-			"external_url": "https://propergandertywyn.com/wp-content/uploads/2026/10/Proper-Gander-Festive-Menu-2026.pdf",
-			"external_label": "Festive menu (PDF)"
-		},
-		{
-			"title": "Tywyn Late Night Christmas Shopping",
-			"summary": "Nearly 30 independent shops, cafes and businesses on the High Street open late, with festive food and drink specials, gift vouchers, and Christmas meat, veg and wreaths to pre-order.",
-			"start_date": "2026-11-26",
-			"start_time": "17:00",
-			"end_time": "19:00",
-			"location": "Tywyn High Street",
-			"locality": "Tywyn",
-			"internal_url": "/events/tywyn-late-night-christmas-shopping/",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Tywyn Rotary Santa Sleigh",
-			"summary": "Tywyn Rotary Club's sleigh brings Santa to streets across Tywyn, Aberdyfi and the nearby villages on 11 days in December, ending at the Spar in Tywyn on Christmas Eve.",
-			"start_date": "2026-12-02",
-			"end_date": "2026-12-24",
-			"dates": [
-				"2026-12-02",
-				"2026-12-04",
-				"2026-12-07",
-				"2026-12-09",
-				"2026-12-11",
-				"2026-12-12",
-				"2026-12-14",
-				"2026-12-16",
-				"2026-12-18",
-				"2026-12-19",
-				"2026-12-24"
-			],
-			"location": "Tywyn, Aberdyfi and nearby villages",
-			"internal_url": "/events/tywyn-rotary-santa-sleigh/",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Winter Willow Wreath Workshop",
-			"summary": "Weave a willow wreath and dress it with festive foliage in the reserve's tractor shed, with all materials, a hot drink and a mince pie included.",
-			"start_date": "2026-12-05",
-			"start_time": "13:30",
-			"end_time": "15:30",
-			"location": "RSPB Ynys-hir",
-			"locality": "Machynlleth",
-			"tags": ["christmas"],
-			"external_url": "https://www.facebook.com/photo/?fbid=1129519952919542&set=a.208591765012370",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Glandyfi Castle Christmas Fair",
-			"summary": "The castle's first Christmas fair, with local stallholders and festive trees through the rooms. Tickets are sold in advance.",
-			"start_date": "2026-12-09",
-			"start_time": "11:00",
-			"end_time": "16:00",
-			"location": "Glandyfi Castle",
-			"locality": "Machynlleth",
-			"external_url": "https://glandyfi-castle.sumupstore.com/product/christmas-fair-wednesday-9th-december-1",
-			"tags": ["christmas"],
-			"external_label": "Tickets at Glandyfi Castle"
-		},
-		{
-			"title": "Tea With Santa",
-			"summary": "A new festive afternoon at Neuadd Pendre with afternoon tea, Christmas songs, games and a present from Santa for every child. Tickets are pre-booked at Grays Coffee Shop.",
-			"start_date": "2026-12-11",
-			"start_time": "16:00",
-			"location": "Neuadd Pendre, Tywyn",
-			"locality": "Tywyn",
-			"tags": ["christmas"],
-			"external_url": "https://www.facebook.com/photo/?fbid=122180852414898929&set=a.122121447104898929",
-			"external_label": "Details on Facebook"
-		},
-		{
-			"title": "Christmas Carol Concerts",
-			"summary": "Community carol concerts and singalongs fill churches across the area through December.",
-			"start_date": "2026-12-01",
-			"month_only": true,
-			"location": "Local churches"
-		},
-		{
-			"title": "New Year's Eve Party",
-			"summary": "Ring in the new year with live music and fireworks at Neuadd Dyfi and pubs across Aberdyfi and Tywyn.",
-			"start_date": "2026-12-31",
-			"location": "Neuadd Dyfi, Aberdyfi"
-		},
-		{
-			"title": "Machynlleth Lantern Procession",
-			"summary": "Handmade lanterns parade through Machynlleth after dark, setting off from Canolfan Owain Glyndŵr and finishing on the lawn at Y Plas. A separate ticketed firework display follows, run by Tân-gwyllt Machynlleth.",
-			"start_date": "2026-10-31",
-			"start_time": "18:30",
-			"location": "Canolfan Owain Glyndŵr, Machynlleth",
-			"locality": "Machynlleth",
-			"tags": ["halloween", "fireworks"],
-			"external_url": "https://dyddiadurdyfi.org/en/events/72-bro-ddyfi-lantern-procession",
-			"external_label": "Details on Dyfi Diary"
-		},
-		{
-			"title": "Aberystwyth Fireworks Display",
-			"summary": "The town's annual display at Aberystwyth Rugby Club, run by Ardal Aberystwyth Rotary Club to raise money for local good causes. Gates open at 5.30pm and the fireworks start at 7pm. Entry is ticketed.",
-			"start_date": "2026-11-05",
-			"start_time": "17:30",
-			"location": "Aberystwyth Rugby Club, Plascrug Avenue",
 			"locality": "Aberystwyth",
-			"tags": ["fireworks"],
-			"external_url": "https://www.tickettailor.com/events/ardalaberystwythrotaryclub1/2386899",
-			"external_label": "Buy tickets"
-		},
-		{
-			"title": "Barmouth Bonfire and Fireworks",
-			"summary": "A community bonfire and pyromusical firework display on Barmouth quay, paid for entirely by donations. A DJ and samba band warm things up from 5pm, the bonfire is lit at 6.30pm and the fireworks start at 7pm.",
-			"start_date": "2026-11-07",
-			"start_time": "18:30",
-			"location": "The Quay, Barmouth",
-			"locality": "Barmouth",
-			"external_url": "https://www.facebook.com/photo/?fbid=1115720504550026&set=a.130221459766607",
-			"external_label": "Details on Facebook",
-			"tags": ["fireworks"]
-		},
-		{
-			"title": "Festive Menu at the Railway Inn",
-			"summary": "The Railway Inn at Abergynolwyn runs a festive party menu through the season, with bookings taken for tables of six or more from 20 November.",
-			"start_date": "2026-11-20",
-			"end_date": "2026-12-24",
-			"location": "Railway Inn, Abergynolwyn",
-			"locality": "Abergynolwyn",
-			"external_url": "https://www.facebook.com/photo/?fbid=989566297523930&set=pcb.4578527615758441",
-			"external_label": "Details on Facebook",
-			"tags": ["christmas", "menu"]
-		},
-		{
-			"title": "Festive Menu at the Penhelig Arms",
-			"summary": "The Penhelig Arms in Aberdyfi offers a three-course festive set menu at lunch and dinner from 9 November to 30 December, except on Christmas Day and Boxing Day, which have their own separate menus. Vegan and gluten-free choices and a festive menu for younger guests are available, and larger parties can ask about group tables or private hire on 01654 767215.",
-			"start_date": "2026-11-09",
-			"end_date": "2026-12-30",
-			"location": "Penhelig Arms, Aberdyfi",
-			"locality": "Aberdyfi",
-			"external_url": "https://www.penheligarmspubaberdyfi.co.uk/festive-menu",
-			"external_label": "See the festive menu",
-			"tags": ["christmas", "menu"]
-		},
-		{
-			"title": "Christmas Fayre at the Dragon Theatre",
-			"summary": "A one-day indoor Christmas craft and gift fair at the Dragon Theatre in Barmouth, with a mix of stalls to browse for presents. No visitor entry price is published, so check with the theatre before you travel.",
-			"start_date": "2026-11-28",
-			"start_time": "10:00",
-			"end_time": "16:00",
-			"location": "The Dragon Theatre (Theatr y Ddraig), Barmouth",
-			"locality": "Barmouth",
-			"external_url": "https://www.theatryddraig.cymru/events/christmas-fayre-ffair-y-nadolig",
-			"external_label": "Event details",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Aberystwyth Christmas Lights Switch-On and Market",
-			"summary": "Aberystwyth switches on its Christmas lights on Saturday 28 November 2026, with a food and craft market from midday to 7pm along Baker Street and at Capel Seion Vestry. A lantern parade leaves St Michael's at 5.30pm and ends at Owain Glyndwr Square, where the tree is lit; stall details may still change and no admission price is published.",
-			"start_date": "2026-11-28",
-			"start_time": "12:00",
-			"end_time": "19:00",
-			"location": "Baker Street, Aberystwyth",
-			"locality": "Aberystwyth",
-			"external_url": "https://menter-aberystwyth.org.uk/christmas/",
-			"external_label": "Details from Menter Aberystwyth",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Barmouth Christmas Lights Switch-On",
-			"summary": "Barmouth's Christmas tree and town lights are switched on by the Mayor on the evening of Thursday 3 December, with carol singing, bells and a samba band on the High Street. Shops stay open late with festive refreshments, children can meet Father Christmas, and many pubs and hotels have live music.",
-			"start_date": "2026-12-03",
-			"location": "Barmouth High Street",
-			"locality": "Barmouth",
-			"external_url": "https://www.barmouthtowncouncil.gov.uk/council-events",
-			"external_label": "Details from Barmouth Town Council",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Tinsel and Turkey Specials",
-			"summary": "Pair a steam train ride from Tywyn Wharf with a festive cooked lunch in King's Café, running on just two Saturdays, 5 and 12 December 2026. Trains leave at 10:30 and 14:10 with lunch served at 13:15, so you can eat before or after your ride, and normal train fares are charged on top of the meal price.",
-			"start_date": "2026-12-05",
-			"end_date": "2026-12-12",
-			"dates": ["2026-12-05", "2026-12-12"],
-			"start_time": "10:30",
-			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn",
-			"external_url": "https://www.talyllyn.co.uk/series/tinsel-turkey-specials",
-			"external_label": "Book with the Talyllyn Railway",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Dyfi Wildlife Centre Christmas Craft Fair",
-			"summary": "Local makers sell handmade gifts and crafts indoors at the Dyfi Wildlife Centre, open on both Saturday 5 and Sunday 6 December from 11am to 3pm. It is a two-day event this year, up from a single day in 2025, and admission is not stated so check with the centre before you go.",
-			"start_date": "2026-12-05",
-			"end_date": "2026-12-06",
-			"start_time": "11:00",
-			"end_time": "15:00",
-			"location": "Dyfi Wildlife Centre, Machynlleth",
-			"locality": "Machynlleth",
-			"external_url": "https://www.dyfiospreyproject.com/events/2026-12-05-dyfi-wildlife-centre-christmas-craft-fair-2026",
-			"external_label": "Event details",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Pantomime at the Dragon Theatre",
-			"summary": "Magic Light Productions bring a family pantomime to Barmouth's Dragon Theatre on Sunday 6 December 2026, with two performances at 1pm and 5pm. Expect a comic adventure starring Dame Trott and her son Silly Billy against a scheming queen, with plenty of cheering, booing and audience participation.",
-			"start_date": "2026-12-06",
-			"start_time": "13:00",
-			"location": "The Dragon Theatre (Theatr y Ddraig), Barmouth",
-			"locality": "Barmouth",
-			"external_url": "https://www.theatryddraig.cymru/events/the-dragon-theatre-pantomime-2026",
-			"external_label": "Book tickets",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Y Tren Nadolig Fictoraidd, the Victorian Christmas Train",
-			"summary": "A decorated Victorian steam train leaves Tywyn Wharf at 11:00 on three Tuesdays only (8, 15 and 22 December), with mulled wine at departure, guides talking through Victorian and Welsh Christmas customs, and a festive cream tea at Abergynolwyn. Fares are £47.50 adult and £23.75 child, the carriages are unheated and not wheelchair accessible, and anyone travelling in Victorian dress gets a £10 voucher on the day.",
-			"start_date": "2026-12-08",
-			"end_date": "2026-12-22",
-			"dates": ["2026-12-08", "2026-12-15", "2026-12-22"],
-			"start_time": "11:00",
-			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn",
-			"external_url": "https://www.talyllyn.co.uk/series/y-tren-nadolig-fictoraidd",
-			"external_label": "Book with the Talyllyn Railway",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Santa Special Steam Trains",
-			"summary": "On the weekend of Saturday 12 and Sunday 13 December, a train rides up the Dulas Valley from Corris to Maespoeth Junction, where children can visit Santa's grotto and collect a present. Tickets must be booked in advance, running times and the locomotive can change on the day, and the railway only accepts cancellations more than 7 days before travel.",
-			"start_date": "2026-12-12",
-			"end_date": "2026-12-13",
-			"dates": ["2026-12-12", "2026-12-13"],
-			"start_time": "11:00",
-			"location": "Corris Railway, Corris",
-			"locality": "Corris",
-			"external_url": "https://www.corris.co.uk/tickets/?cid=my-calendar&month=12&yr=2026",
-			"external_label": "Book Santa Steam Trains",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Barmouth Santa Dash",
-			"summary": "Pull on a Santa suit for a relaxed two-mile run, jog or walk along the Barmouth promenade and back, led by the town's Striders running club. It is untimed and family-friendly, with a medal and goodie bag for finishers.",
-			"start_date": "2026-12-12",
-			"start_time": "11:00",
-			"end_time": "13:00",
-			"location": "Barmouth Lifeboat Station",
-			"locality": "Barmouth",
-			"external_url": "https://www.eventbrite.co.uk/e/barmouth-santa-dash-2026-tickets-1978608731980",
-			"external_label": "Book Santa Dash tickets",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Santa's Postbox at Morawel",
-			"summary": "Santa brings his postbox to Morawel for the afternoon, so children can post their Christmas letters to him in person. Put a name and address on the letter and he will write back from the North Pole.",
-			"start_date": "2026-12-12",
-			"start_time": "14:00",
-			"end_time": "15:30",
-			"location": "Morawel LL36, Tywyn",
-			"locality": "Tywyn",
-			"internal_url": "/events/santas-postbox-at-morawel/",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Tractors with Lights Parade",
-			"summary": "A convoy of Christmas-lit tractors sets off from Dolgellau farmers' mart at 16:30 and rolls through Llanelltyd and Bontddu, pausing in Barmouth's Main Car Park before carrying on to Porthmadog. Watching is free (the £10 entry is per vehicle taking part), and the money raised goes to Wales Air Ambulance, Prostate Cancer Cymru and Breast Cancer Care at Ysbyty Gwynedd.",
-			"start_date": "2026-12-13",
-			"start_time": "17:40",
-			"end_time": "18:30",
-			"location": "Barmouth Main Car Park",
-			"locality": "Barmouth",
-			"external_url": "https://www.facebook.com/photo/?fbid=122209827140470371&set=a.122117695088470371",
-			"external_label": "Details on Facebook",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "A Ticket to Christmas at the Vale of Rheidol",
-			"summary": "A steam train ride from Aberystwyth to Capel Bangor and back is followed by a visit to Santa in his grotto at the Engine Shed Museum, where every child gets a present. It runs every day from 16 to 23 December, with trains at 13:30, 15:00, 16:30 and 18:00 (just the two later ones on Friday 18th), and the 16:30 on Thursday 17th is a relaxed session for visitors of any age with additional learning needs, autism, sensory processing differences or other neurodivergence. Tickets are £26.25 for adults and children and £5.30 for infants, booked online or by phone.",
-			"start_date": "2026-12-16",
-			"end_date": "2026-12-23",
-			"dates": [
-				"2026-12-16",
-				"2026-12-17",
-				"2026-12-18",
-				"2026-12-19",
-				"2026-12-20",
-				"2026-12-21",
-				"2026-12-22",
-				"2026-12-23"
-			],
-			"location": "Vale of Rheidol Railway, Aberystwyth",
-			"locality": "Aberystwyth",
-			"external_url": "https://vor.wales/ticket-to-christmas/",
-			"external_label": "Book Ticket to Christmas",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Santa Specials at the Talyllyn Railway",
-			"summary": "Santa trains leave Tywyn Wharf at 11:00 and 14:00 on just four days: Saturday 19, Sunday 20, Wednesday 23 and Thursday 24 December 2026. Each child meets Father Christmas at the end of the ride and gets a gift and a treat, with mince pies and mulled wine included in the ticket (£23 per adult or child, £7 for under-2s and £5 for dogs), so arrive at least 15 minutes early.",
-			"start_date": "2026-12-19",
-			"end_date": "2026-12-24",
-			"dates": ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24"],
-			"start_time": "11:00",
-			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn",
-			"external_url": "https://www.talyllyn.co.uk/series/santa-specials",
-			"external_label": "Book Santa Specials",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "The Carol Train",
-			"summary": "An evening steam train leaves Tywyn Wharf at 18:45 for Abergynolwyn, where the carol singing starts, with mulled wine and mince pies served at the station from 18:30 and food and drink at the Abergynolwyn cafe. Tickets are booked through the railway's website (adults £17, children £7, dogs £5), and a charity raffle supports Tŷ Gobaith Children's Hospice.",
-			"start_date": "2026-12-19",
-			"start_time": "18:45",
-			"end_time": "22:00",
-			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn",
-			"external_url": "https://www.talyllyn.co.uk/events/the-carol-train",
-			"external_label": "Book on the Talyllyn Railway site",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "The Spirit of Christmas",
-			"summary": "A heated, festively decorated train leaves Tywyn Wharf at midday on Monday 21 December and runs up the Fathew Valley to Abergynolwyn, where a festive afternoon tea is served before the return at about 3pm. Tickets are £45 (£30 for Talyllyn Railway Preservation Society members), booking is essential as places are limited, and the railway pitches it at adults, so check before bringing children.",
-			"start_date": "2026-12-21",
-			"start_time": "12:00",
-			"end_time": "15:00",
-			"location": "Talyllyn Railway, Tywyn",
-			"locality": "Tywyn",
-			"external_url": "https://www.talyllyn.co.uk/events/the-spirit-of-christmas",
-			"external_label": "Book on talyllyn.co.uk",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Christmas Day Lunch at the Penhelig Arms",
-			"summary": "The Penhelig Arms Hotel in Aberdyfi is taking bookings for a set three-course lunch on Christmas Day, Friday 25 December 2026. Prices and sitting times are not published online, so ring the hotel on 01654 767215 to confirm before you plan around it.",
-			"start_date": "2026-12-25",
-			"location": "Penhelig Arms, Aberdyfi",
-			"locality": "Aberdyfi",
-			"external_url": "https://www.penheligarmspubaberdyfi.co.uk/christmas-day",
-			"external_label": "Book Christmas Day lunch",
-			"tags": ["christmas", "menu"]
-		},
-		{
-			"title": "Christmas Presence",
-			"summary": "The Magic Lantern Cinema opens its doors on Christmas Day for a free community gathering, with a soup lunch, a drink and a mince pie, and a film for anyone who wants to stay. You can drop in between 11am and 3pm, but booking a free ticket in advance helps the volunteer team plan the catering.",
-			"start_date": "2026-12-25",
-			"start_time": "11:00",
-			"end_time": "15:00",
-			"location": "Magic Lantern, Tywyn",
-			"locality": "Tywyn",
-			"external_url": "https://tywyncinema.co.uk/MagicLantern.dll/WhatsOn?f=189539",
-			"external_label": "Book a free place",
-			"tags": ["christmas"]
-		},
-		{
-			"title": "Boxing Day Set Menu at the Penhelig Arms",
-			"summary": "The Penhelig Arms in Aberdyfi is serving a Boxing Day set menu on Saturday 26 December, with a baked mushroom starter, a choice of steak and Malbec pie or salmon en croûte, and a fruit crumble to finish. No price or serving times are published, so ring the hotel on 01654 767215 or book through its website.",
-			"start_date": "2026-12-26",
-			"location": "Penhelig Arms, Aberdyfi",
-			"locality": "Aberdyfi",
-			"external_url": "https://www.penheligarmspubaberdyfi.co.uk/boxing-day",
-			"external_label": "Boxing Day menu and booking",
-			"tags": ["christmas", "menu"]
+			"external_url": "https://abercomedyfest.co.uk/",
+			"external_label": "Festival website and tickets"
 		},
 		{
 			"title": "Steam 'n' Scream at the Talyllyn Railway",
 			"summary": "A Halloween meal at Tywyn Wharf followed by a steam train out to Dolgoch Woods after dark. Two sittings each evening, at 4.30pm and 6.30pm, with a two course meal included in the ticket.",
-			"start_date": "2026-10-29",
-			"end_date": "2026-10-30",
-			"dates": ["2026-10-29", "2026-10-30"],
+			"start_date": "2027-10-28",
+			"end_date": "2027-10-29",
+			"dates": ["2027-10-28", "2027-10-29"],
 			"start_time": "16:30",
 			"location": "Talyllyn Railway, Tywyn",
 			"locality": "Tywyn",
-			"external_url": "https://www.talyllyn.co.uk/events/steam-n-scream",
-			"external_label": "Book Steam 'n' Scream",
+			"external_url": "https://www.talyllyn.co.uk/events/steam-n-scream-g5drg6s",
+			"external_label": "Details from the Talyllyn Railway",
 			"tags": ["halloween"]
 		},
 		{
-			"title": "Little Monster Squad",
-			"summary": "An hour of Halloween crafts, games and biscuit decorating for children at King's Cafe on Tywyn Wharf station, finishing with a dance to scare the ghosts away. Five pounds a child including a goodie bag, accompanying adults free, paid at the booking office on the day.",
-			"start_date": "2026-10-30",
-			"start_time": "15:00",
-			"end_time": "16:00",
-			"location": "King's Cafe, Tywyn",
-			"locality": "Tywyn",
-			"internal_url": "/eating/kings-cafe-at-talyllyn-railway/",
-			"external_url": "https://www.talyllyn.co.uk/events/little-monster-squad",
-			"external_label": "Details and times",
+			"title": "Trick or Treat Trains",
+			"summary": "Come in costume for a Halloween ride on the Corris Railway, with a themed feast of treats.",
+			"start_date": "2027-10-30",
+			"start_time": "13:30",
+			"end_time": "17:15",
+			"location": "Corris Railway, Corris",
+			"locality": "Corris",
+			"external_url": "https://www.corris.co.uk/tickets/?cid=my-calendar&month=10&yr=2027",
+			"external_label": "Corris Railway calendar",
 			"tags": ["halloween"]
+		},
+		{
+			"title": "Machynlleth Lantern Procession",
+			"summary": "Handmade lanterns parade through Machynlleth after dark at Halloween, finishing on the lawn at Y Plas. In 2026 a separate ticketed firework display followed.",
+			"start_date": "2027-10-01",
+			"location": "Machynlleth",
+			"locality": "Machynlleth",
+			"tags": ["halloween", "fireworks"],
+			"month_only": true
+		},
+		{
+			"title": "Aberdyfi Bonfire Night",
+			"summary": "The closest big display to Tywyn, on the beach behind the fire station. There is a hog roast and a great bonfire before the fireworks, and entry is free with buckets going round for the fire service.",
+			"start_date": "2027-11-01",
+			"location": "The beach behind Aberdyfi Fire Station",
+			"locality": "Aberdyfi",
+			"tags": ["fireworks"],
+			"month_only": true
+		},
+		{
+			"title": "Aberystwyth Fireworks Display",
+			"summary": "The town's annual display at Aberystwyth Rugby Club, run by Ardal Aberystwyth Rotary Club to raise money for local good causes. Entry is ticketed.",
+			"start_date": "2027-11-01",
+			"location": "Aberystwyth Rugby Club, Plascrug Avenue",
+			"locality": "Aberystwyth",
+			"tags": ["fireworks"],
+			"month_only": true
+		},
+		{
+			"title": "Barmouth Bonfire and Fireworks",
+			"summary": "A community bonfire and pyromusical firework display on Barmouth quay, paid for entirely by donations.",
+			"start_date": "2027-11-01",
+			"location": "The Quay, Barmouth",
+			"locality": "Barmouth",
+			"tags": ["fireworks"],
+			"month_only": true
+		},
+		{
+			"title": "Tywyn Christmas Market and Lights Switch-On",
+			"summary": "A street market on the High Street and a craft market at the leisure centre, with food stalls, local musicians and Santa's grotto, building up to the Christmas lights going on at teatime.",
+			"start_date": "2027-11-01",
+			"location": "Tywyn High Street and Leisure Centre",
+			"locality": "Tywyn",
+			"tags": ["christmas"],
+			"month_only": true
+		},
+		{
+			"title": "Tywyn Late Night Christmas Shopping",
+			"summary": "Independent shops, cafes and businesses on the High Street stay open late for an evening of Christmas shopping, with festive food and drink.",
+			"start_date": "2027-11-01",
+			"location": "Tywyn High Street",
+			"locality": "Tywyn",
+			"internal_url": "/events/tywyn-late-night-christmas-shopping/",
+			"tags": ["christmas"],
+			"month_only": true
+		},
+		{
+			"title": "Aberystwyth Christmas Lights Switch-On and Market",
+			"summary": "Aberystwyth switches on its Christmas lights with a food and craft market and a lantern parade through the town.",
+			"start_date": "2027-11-01",
+			"location": "Aberystwyth",
+			"locality": "Aberystwyth",
+			"external_url": "https://menter-aberystwyth.org.uk/christmas/",
+			"external_label": "Details from Menter Aberystwyth",
+			"tags": ["christmas"],
+			"month_only": true
+		},
+		{
+			"title": "Santa Specials at the Talyllyn Railway",
+			"summary": "Santa trains run from Tywyn Wharf on four days before Christmas. Each child meets Father Christmas and gets a gift and a treat, with mince pies and mulled wine for the grown-ups. Train times and prices are still to be announced.",
+			"start_date": "2027-12-18",
+			"end_date": "2027-12-24",
+			"dates": ["2027-12-18", "2027-12-19", "2027-12-23", "2027-12-24"],
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/santa-specials-vxvkd0p",
+			"external_label": "Details from the Talyllyn Railway",
+			"tags": ["christmas"]
+		},
+		{
+			"title": "The Carol Train",
+			"summary": "An evening steam train from Tywyn Wharf to Abergynolwyn for carol singing at the station, with mulled wine and mince pies before you set off. Times and prices are still to be announced.",
+			"start_date": "2027-12-18",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/the-carol-train-qkcdsv1",
+			"external_label": "Details from the Talyllyn Railway",
+			"tags": ["christmas"]
+		},
+		{
+			"title": "The Spirit of Christmas",
+			"summary": "A heated, decorated train for grown-ups, running up the valley to Abergynolwyn for a festive afternoon tea. Places are limited, and the time and price are still to be announced.",
+			"start_date": "2027-12-22",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/the-spirit-of-christmas-mc7221d",
+			"external_label": "Details from the Talyllyn Railway",
+			"tags": ["christmas"]
+		},
+		{
+			"title": "Festive Steam",
+			"summary": "Steam trains run on the Talyllyn Railway every day from Boxing Day until just after New Year, with both station cafes open.",
+			"start_date": "2027-12-26",
+			"end_date": "2028-01-02",
+			"location": "Talyllyn Railway, Tywyn",
+			"locality": "Tywyn",
+			"external_url": "https://www.talyllyn.co.uk/events/festive-steam-80ygxj8",
+			"external_label": "Book with the Talyllyn Railway",
+			"tags": ["christmas"]
+		},
+		{
+			"title": "New Year's Eve Party",
+			"summary": "Ring in the new year with live music and fireworks at Neuadd Dyfi and pubs across Aberdyfi and Tywyn.",
+			"start_date": "2027-12-31",
+			"location": "Neuadd Dyfi, Aberdyfi"
+		},
+		{
+			"title": "Aberdovey Christmas Market",
+			"summary": "Aberdyfi Community Council's Christmas fair, a morning of festive stalls at Neuadd Dyfi.",
+			"start_date": "2027-12-01",
+			"location": "Neuadd Dyfi, Aberdyfi",
+			"locality": "Aberdyfi",
+			"tags": ["christmas"],
+			"month_only": true
+		},
+		{
+			"title": "Barmouth Christmas Lights Switch-On",
+			"summary": "Barmouth's Christmas tree and town lights are switched on with carol singing and Father Christmas, and the shops stay open late. It is traditionally held on the first Thursday in December.",
+			"start_date": "2027-12-01",
+			"location": "Barmouth High Street",
+			"locality": "Barmouth",
+			"external_url": "https://www.barmouthtowncouncil.gov.uk/council-events",
+			"external_label": "Details from Barmouth Town Council",
+			"tags": ["christmas"],
+			"month_only": true
+		},
+		{
+			"title": "Tywyn Rotary Santa Sleigh",
+			"summary": "Tywyn Rotary Club's sleigh brings Santa to streets across Tywyn, Aberdyfi and the nearby villages in the run-up to Christmas.",
+			"start_date": "2027-12-01",
+			"location": "Tywyn, Aberdyfi and nearby villages",
+			"internal_url": "/events/tywyn-rotary-santa-sleigh/",
+			"tags": ["christmas"],
+			"month_only": true
+		},
+		{
+			"title": "Christmas Carol Concerts",
+			"summary": "Community carol concerts and singalongs fill churches across the area through December.",
+			"start_date": "2027-12-01",
+			"month_only": true,
+			"location": "Local churches"
 		}
 	]
 }

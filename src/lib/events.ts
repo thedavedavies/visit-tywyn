@@ -331,13 +331,16 @@ export function eventsByMonth(now: Date = new Date(), tag?: string): EventMonthG
 const ROLLOVER_LEAD_DAYS = 5;
 
 /**
- * Month name to feature in the events page H1 / title - normally the
+ * Month name and its year to feature on the events page - normally the
  * current month, but within the final `ROLLOVER_LEAD_DAYS` days it rolls
  * forward to the next month (see the constant above). Resolved in
  * Europe/London so the rollover flips on the UK calendar rather than the
  * build server's UTC midnight, and December correctly rolls into January.
  */
-export function featuredEventsMonth(now: Date = new Date(), leadDays = ROLLOVER_LEAD_DAYS): string {
+export function featuredEventsMonth(
+	now: Date = new Date(),
+	leadDays = ROLLOVER_LEAD_DAYS,
+): { month: string; year: string } {
 	const parts = new Intl.DateTimeFormat('en-GB', {
 		timeZone: 'Europe/London',
 		year: 'numeric',
@@ -354,5 +357,6 @@ export function featuredEventsMonth(now: Date = new Date(), leadDays = ROLLOVER_
 	// 0-indexed month for Date.UTC: current = month - 1, next = month
 	// (Date.UTC rolls a December "next" into January of year + 1).
 	const targetMonth0 = rollToNext ? month : month - 1;
-	return MONTH_FORMATTER.format(new Date(Date.UTC(year, targetMonth0, 15, 12)));
+	const target = new Date(Date.UTC(year, targetMonth0, 15, 12));
+	return { month: MONTH_FORMATTER.format(target), year: String(target.getUTCFullYear()) };
 }

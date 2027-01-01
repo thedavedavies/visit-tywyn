@@ -15,18 +15,18 @@ const breadcrumbs = [{ label: 'Home', href: '/' }, { label: 'Events' }];
 // H1 + <title> lead with the month ("June events in Tywyn and Aberdyfi")
 // and roll forward a few days before month-end so search engines index
 // the next month ahead of time. Recomputed on every ~3-hourly rebuild.
-const month = featuredEventsMonth();
+const { month, year } = featuredEventsMonth();
 const eventsTitle = `${month} events in Tywyn and Aberdyfi`;
 
 // The subtitle + intro copy live in events.md (so the owner can edit the
-// prose) but carry a `{month}` placeholder. The subtitle is a plain
+// prose) but carry `{month}` / `{year}` placeholders. The subtitle is a plain
 // frontmatter string; the body is the compiled markdown HTML. We swap
-// the token for the live month in both, falling back to <Content /> if
+// the tokens for the live values in both, falling back to <Content /> if
 // the compiled HTML ever isn't available.
-const subtitle = page?.data.subtitle?.replaceAll('{month}', month);
-const introHtml = (
-	page as { rendered?: { html?: string } } | undefined
-)?.rendered?.html?.replaceAll('{month}', month);
+const subtitle = page?.data.subtitle?.replaceAll('{month}', month).replaceAll('{year}', year);
+const introHtml = (page as { rendered?: { html?: string } } | undefined)?.rendered?.html
+	?.replaceAll('{month}', month)
+	.replaceAll('{year}', year);
 
 const events = upcomingEvents();
 

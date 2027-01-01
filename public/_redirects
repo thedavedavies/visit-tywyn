@@ -104,6 +104,9 @@
 /event/race-the-train/index.html  /events/  301
 /events/getting-around/  /getting-around/  301
 /events/getting-around/index.html  /getting-around/  301
+# One-off December 2026 event, retired when the calendar rolled to 2027.
+/events/santas-postbox-at-morawel/  /events/christmas/  301
+/events/santas-postbox-at-morawel  /events/christmas/  301
 # Bare directory forms of the legacy URLs below. Google indexes the
 # directory form (it normalizes /index.html away), so these are the
 # variants crawlers and backlinks actually hold; they were 404ing
